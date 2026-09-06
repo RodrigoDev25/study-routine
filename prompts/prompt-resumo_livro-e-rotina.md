@@ -1,0 +1,1 @@
+#resumo do livro e da rotina de estudos
