@@ -90,3 +90,7 @@ O diretório [`prompts/`](./prompts) reúne os prompts usados para padronizar a 
 - Sem atalhos digitais na leitura. Livro físico, papel e caneta. A IA entra apenas na etapa de feedback.
 - Um arquivo de feedback por dia, por livro, independentemente de quantas sessões ocorrerem.
 - Nomenclatura cronológica em tudo o que é escaneado ou gerado, para que o histórico se organize por conta própria.
+
+## Lista de Livros Concluidos
+
+- 
