@@ -1,18 +1,18 @@
-# Focus: The Hidden Driver of Excellence — Resumo e Rotina de Estudo
+# Foco — Resumo e Rotina de Estudo
 
 ## Sobre o livro
 
-**Autor:** Daniel Goleman (psicólogo, ex-jornalista científico do New York Times, autor de "Inteligência Emocional")
-**Ano de publicação original:** 2013
-**Categoria temática:** liderança-relações (o livro usa neurociência da atenção como base, mas sua aplicação central é autoconhecimento, empatia e liderança — não é um livro de tecnologia nem de estratégia de negócios propriamente dito)
+**Autor:** Daniel Goleman (psicólogo, ex-jornalista científico do New York Times, autor de "Inteligência Emocional")  
+**Ano de publicação original:** 2013  
+**Edição usada neste plano:** não informada. Confira o sumário do seu exemplar antes da primeira sessão.  
+**Categoria temática:** Liderança e Relações (o livro usa neurociência da atenção como base, mas sua aplicação central é autoconhecimento, empatia e liderança — não é um livro de tecnologia nem de estratégia de negócios propriamente dito)  
+**Tipo e dificuldade:** conceitual, baseado em pesquisa; intermediária
 
-Goleman parte de uma tese simples e ambiciosa: atenção é um recurso mental subestimado que funciona como um músculo — se maltratado, atrofia; se exercitado, cresce — e é esse recurso, mais do que talento bruto, que separa quem alcança excelência de quem não alcança. O livro organiza a pesquisa sobre atenção em três direções que precisam ser cultivadas em conjunto: **foco interior** (autoconsciência, capacidade de monitorar os próprios estados internos e impulsos), **foco no outro** (empatia, a base de relações eficazes) e **foco exterior** (percepção de sistemas, padrões e contextos mais amplos em que a pessoa e as organizações operam).
-
-A partir desse framework tríplice, Goleman argumenta que a inteligência emocional — combinação de autoconsciência, autocontrole, empatia e habilidade social — depende diretamente de como a atenção é distribuída entre essas três direções, e que déficits em qualquer uma delas explicam falhas recorrentes de liderança, de aprendizagem e de convivência social. O livro também desconstrói o mito popular da "regra das 10 mil horas", argumentando que não é a quantidade de prática que gera excelência, mas a qualidade do que ele chama de "prática inteligente": feedback preciso, correção de erros específicos e ciclos de recuperação — e não simples repetição.
-
-Na parte final, Goleman conecta esses conceitos a liderança organizacional (o "líder de foco triplo", capaz de alternar entre autoconsciência, leitura da equipe e leitura do sistema mais amplo) e a desafios coletivos de longo prazo, como a dificuldade humana de prestar atenção a ameaças distantes e difusas (ele usa o exemplo de crises ambientais como caso extremo de "cegueira sistêmica").
+O livro trata a atenção como uma habilidade e pergunta que tipos de foco existem, como funcionam e que papel têm no desempenho e na liderança.
 
 ## Estrutura do livro
+
+**Abertura** (cap. 1): capítulo introdutório, fora das partes numeradas.
 
 **Parte I — A Anatomia da Atenção** (caps. 2 a 5): mecanismos cerebrais da atenção — o que é atenção "de cima para baixo" vs. "de baixo para cima", o valor de uma mente que divaga, e como encontrar equilíbrio entre foco e devaneio produtivo.
 
@@ -34,7 +34,7 @@ O livro tem uma arquitetura deliberadamente aditiva: cada parte introduz um "tip
 
 ## Rotina de estudo proposta
 
-### Bloco 1 — Parte I: A Anatomia da Atenção (caps. 2-5)
+### Bloco 1 — Abertura e Parte I: A Anatomia da Atenção (caps. 1-5)
 - **Foco de leitura:** distinção entre atenção "de cima para baixo" (voluntária, dirigida) e "de baixo para cima" (automática, reativa a estímulos), e o valor da mente divagante.
 - **Pergunta-guia:** "Descreva de memória a diferença entre os dois tipos de atenção do capítulo 3, e dê um exemplo do seu próprio dia em que cada um predominou."
 - **Ponto de atenção:** tratar "mente divagante" como sinônimo de distração improdutiva — Goleman argumenta que o devaneio tem função cognitiva (associação de ideias, criatividade) quando ocorre em equilíbrio, não é um defeito a eliminar.
@@ -75,3 +75,11 @@ O livro tem uma arquitetura deliberadamente aditiva: cada parte introduz um "tip
 - **Antes do Bloco 4:** revisar Blocos 2 e 3 juntos, escrevendo uma frase de síntese para cada um dos dois focos já cobertos (interior, no outro), antes de introduzir o terceiro (exterior).
 - **Antes do Bloco 6:** revisar os Blocos 2, 3 e 4 em conjunto — escrever de memória os três focos lado a lado, já que o Bloco 6 exige comparação simultânea dos três na figura do líder.
 - **Depois de terminar o livro:** revisão final integrando os 7 blocos — escrever, sem consultar o livro, como a "prática inteligente" (Bloco 5) se aplica ao desenvolvimento de cada um dos três focos (Blocos 2, 3, 4), e só depois conferir contra as anotações originais.
+
+## Tese central (leia só depois de terminar o livro)
+
+Goleman parte de uma tese simples e ambiciosa: atenção é um recurso mental subestimado que funciona como um músculo — se maltratado, atrofia; se exercitado, cresce — e é esse recurso, mais do que talento bruto, que separa quem alcança excelência de quem não alcança. O livro organiza a pesquisa sobre atenção em três direções que precisam ser cultivadas em conjunto: **foco interior** (autoconsciência, capacidade de monitorar os próprios estados internos e impulsos), **foco no outro** (empatia, a base de relações eficazes) e **foco exterior** (percepção de sistemas, padrões e contextos mais amplos em que a pessoa e as organizações operam).
+
+A partir desse framework tríplice, Goleman argumenta que a inteligência emocional — combinação de autoconsciência, autocontrole, empatia e habilidade social — depende diretamente de como a atenção é distribuída entre essas três direções, e que déficits em qualquer uma delas explicam falhas recorrentes de liderança, de aprendizagem e de convivência social. O livro também desconstrói o mito popular da "regra das 10 mil horas", argumentando que não é a quantidade de prática que gera excelência, mas a qualidade do que ele chama de "prática inteligente": feedback preciso, correção de erros específicos e ciclos de recuperação — e não simples repetição.
+
+Na parte final, Goleman conecta esses conceitos a liderança organizacional (o "líder de foco triplo", capaz de alternar entre autoconsciência, leitura da equipe e leitura do sistema mais amplo) e a desafios coletivos de longo prazo, como a dificuldade humana de prestar atenção a ameaças distantes e difusas (ele usa o exemplo de crises ambientais como caso extremo de "cegueira sistêmica").

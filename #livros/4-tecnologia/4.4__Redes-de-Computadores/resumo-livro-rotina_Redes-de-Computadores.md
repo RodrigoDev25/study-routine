@@ -2,13 +2,13 @@
 
 ## Sobre o livro
 
-**Autor:** Andrew S. Tanenbaum (edições 1ª a 4ª); a partir da 5ª edição em coautoria com David J. Wetherall, e na 6ª edição com Nick Feamster e David J. Wetherall.
-**Ano:** primeira edição original em 1981; a tradução mais difundida no Brasil circula em três versões relevantes hoje: 4ª edição (2003), 5ª edição (2011) e 6ª edição (2021, Pearson/Grupo A). A estrutura de capítulos usada abaixo corresponde à 5ª/6ª edição, que reorganizou o livro em torno do modelo de camadas de baixo para cima de forma mais linear que a 4ª. Se você estiver com a 4ª edição, a divisão de capítulos é parecida mas a numeração de subtópicos difere — confira o sumário do seu exemplar.
-**Categoria temática:** tecnologia.
+**Autor:** Andrew S. Tanenbaum (edições 1ª a 4ª); a partir da 5ª edição em coautoria com David J. Wetherall, e na 6ª edição com Nick Feamster e David J. Wetherall.  
+**Ano de publicação original:** primeira edição original em 1981; a tradução mais difundida no Brasil circula em três versões relevantes hoje: 4ª edição (2003), 5ª edição (2011) e 6ª edição (2021, Pearson/Grupo A). A estrutura de capítulos usada abaixo corresponde à 5ª/6ª edição, que reorganizou o livro em torno do modelo de camadas de baixo para cima de forma mais linear que a 4ª. Se você estiver com a 4ª edição, a divisão de capítulos é parecida mas a numeração de subtópicos difere — confira o sumário do seu exemplar.  
+**Edição usada neste plano:** estrutura da 5ª e da 6ª edição. Confira o sumário do seu exemplar.  
+**Categoria temática:** Tecnologia.  
+**Tipo e dificuldade:** técnico; avançada
 
-O livro é o texto de referência mais adotado mundialmente para a disciplina de Redes de Computadores em cursos de graduação em Computação e Engenharia. Sua tese central é organizar a complexidade das redes por meio do **modelo em camadas**: cada camada resolve um problema específico (transmitir bits, entregar quadros num enlace, rotear pacotes entre redes, garantir entrega confiável fim a fim, prover serviços às aplicações) e expõe uma interface simples para a camada acima, escondendo os detalhes de implementação da camada abaixo. O livro constrói o argumento "de baixo para cima": começa na camada física (como transmitir bits sobre um meio físico), sobe para o enlace de dados e controle de acesso ao meio (como organizar bits em quadros e compartilhar um meio entre múltiplos transmissores), depois rede (como encaminhar pacotes entre redes distintas), transporte (como oferecer comunicação confiável fim a fim sobre uma rede não confiável) e aplicação (os protocolos que os programas realmente usam — HTTP, DNS, e-mail). O capítulo de segurança, tratado à parte, atravessa todas as camadas anteriores e nas edições mais recentes (a partir da revisão de Herbert Bos na 6ª edição) foi reformulado para dar peso equivalente a ataques e defesas práticas, não só a criptografia.
-
-Tanenbaum é conhecido por ilustrar cada conceito com exemplos de redes reais (Ethernet, Wi-Fi, Internet, redes celulares) em vez de ficar apenas no nível de protocolo abstrato — isso torna o livro denso em detalhes técnicos concretos (formatos de cabeçalho, algoritmos específicos, números de porta), o que exige uma rotina de leitura com muita recuperação ativa, e não apenas leitura corrida.
+O livro explica como dois computadores conseguem trocar dados, do sinal físico às aplicações. Cada capítulo trata de uma camada desse caminho.
 
 ## Estrutura do livro
 
@@ -106,3 +106,8 @@ Este livro segue o modelo em camadas de forma muito rígida: cada capítulo assu
 - **Antes de iniciar o Bloco 7 (Aplicação):** revise o Bloco 6 (Transporte) — a escolha entre TCP e UDP para cada aplicação (DNS usa UDP, HTTP usa TCP, por exemplo) só faz sentido com as propriedades do Bloco 6 frescas.
 - **Antes de iniciar o Bloco 8 (Segurança):** revise Blocos 5, 6 e 7 juntos — segurança de rede é transversal às camadas; separe uma sessão extra só para reler suas anotações-síntese desses três blocos antes de começar o conteúdo novo.
 
+## Tese central (leia só depois de terminar o livro)
+
+O livro é o texto de referência mais adotado mundialmente para a disciplina de Redes de Computadores em cursos de graduação em Computação e Engenharia. Sua tese central é organizar a complexidade das redes por meio do **modelo em camadas**: cada camada resolve um problema específico (transmitir bits, entregar quadros num enlace, rotear pacotes entre redes, garantir entrega confiável fim a fim, prover serviços às aplicações) e expõe uma interface simples para a camada acima, escondendo os detalhes de implementação da camada abaixo. O livro constrói o argumento "de baixo para cima": começa na camada física (como transmitir bits sobre um meio físico), sobe para o enlace de dados e controle de acesso ao meio (como organizar bits em quadros e compartilhar um meio entre múltiplos transmissores), depois rede (como encaminhar pacotes entre redes distintas), transporte (como oferecer comunicação confiável fim a fim sobre uma rede não confiável) e aplicação (os protocolos que os programas realmente usam — HTTP, DNS, e-mail). O capítulo de segurança, tratado à parte, atravessa todas as camadas anteriores e nas edições mais recentes (a partir da revisão de Herbert Bos na 6ª edição) foi reformulado para dar peso equivalente a ataques e defesas práticas, não só a criptografia.
+
+Tanenbaum é conhecido por ilustrar cada conceito com exemplos de redes reais (Ethernet, Wi-Fi, Internet, redes celulares) em vez de ficar apenas no nível de protocolo abstrato — isso torna o livro denso em detalhes técnicos concretos (formatos de cabeçalho, algoritmos específicos, números de porta), o que exige uma rotina de leitura com muita recuperação ativa, e não apenas leitura corrida.

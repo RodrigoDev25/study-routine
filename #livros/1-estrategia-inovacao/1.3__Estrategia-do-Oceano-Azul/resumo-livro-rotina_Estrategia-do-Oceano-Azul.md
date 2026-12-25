@@ -2,15 +2,13 @@
 
 ## Sobre o livro
 
-**Autores:** W. Chan Kim e Renée Mauborgne (professores do INSEAD)
-**Ano de publicação original:** 2005 (título original: *Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant*); edição ampliada em 2015, com dois capítulos novos e um terceiro estendido, disponível também em português.
-**Categoria temática:** Estratégia e inovação
+**Autores:** W. Chan Kim e Renée Mauborgne (professores do INSEAD)  
+**Ano de publicação original:** 2005 (título original: *Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant*); edição ampliada em 2015, com dois capítulos novos e um terceiro estendido, disponível também em português.  
+**Edição usada neste plano:** edição ampliada (2015), com 11 capítulos.  
+**Categoria temática:** Estratégia e Inovação  
+**Tipo e dificuldade:** prático, com ferramentas de análise; intermediária
 
-O argumento central do livro é uma crítica à lógica dominante de estratégia competitiva baseada em disputar posição dentro de um setor já existente. Os autores chamam esses mercados saturados de "oceanos vermelhos" — espaços onde as regras do jogo são conhecidas, os concorrentes lutam pela mesma fatia de demanda e o crescimento é limitado justamente pela intensidade da rivalidade. Em contraste, "oceanos azuis" são espaços de mercado ainda não explorados, criados quando uma empresa gera demanda nova em vez de brigar por demanda existente. A tese é sustentada por um estudo de 150 movimentos estratégicos ao longo de mais de 100 anos e cerca de 30 setores.
-
-O conceito técnico central é a "inovação de valor": diferente da inovação tecnológica pura ou da simples diferenciação, inovação de valor ocorre quando uma empresa consegue, ao mesmo tempo, reduzir custos e aumentar o valor entregue ao cliente — rompendo o trade-off tradicional entre valor e custo que domina a competição em oceanos vermelhos. A ferramenta mais conhecida do livro para operacionalizar isso é o Quadro Estratégico (Strategy Canvas), combinado com o Modelo de Quatro Ações — eliminar, reduzir, elevar, criar — que orienta a reconstrução dos fatores de competição de um setor.
-
-A estrutura do livro segue uma progressão prática deliberada: primeiro estabelece os conceitos e ferramentas analíticas (o que é um oceano azul e como visualizá-lo), depois detalha os princípios de formulação da estratégia (como reconstruir fronteiras de mercado, focar no panorama geral em vez de números, alcançar demanda não explorada e acertar a sequência estratégica), e por fim trata da execução — como superar obstáculos organizacionais, embutir a execução na própria formulação da estratégia, alinhar valor/lucro/pessoas e sustentar o oceano azul ao longo do tempo, evitando armadilhas comuns de retorno ao pensamento de oceano vermelho.
+O livro pergunta como uma empresa pode crescer sem disputar os mesmos clientes com os mesmos argumentos dos concorrentes. Oferece ferramentas para quem define a estratégia de um negócio.
 
 ## Estrutura do livro
 
@@ -40,7 +38,7 @@ O livro é construído em torno de ferramentas visuais e analíticas (Quadro Est
 
 ## Rotina de estudo proposta
 
-Sugestão: 9 sessões, uma por capítulo. Livro de leitura acessível e bem exemplificado, mas as ferramentas analíticas exigem prática ativa, não só compreensão passiva — reserve tempo extra nas sessões 2, 3 e 5 para desenhar os quadros e modelos com a caneta, não apenas anotar definições.
+Sugestão: 9 sessões: uma por capítulo até o 7, e os capítulos 8 a 11 em duas sessões. Livro de leitura acessível e bem exemplificado, mas as ferramentas analíticas exigem prática ativa, não só compreensão passiva — reserve tempo extra nas sessões 2, 3 e 5 para desenhar os quadros e modelos com a caneta, não apenas anotar definições.
 
 **Sessão 1 — Capítulo 1 (Criando oceanos azuis)**
 - Foco: a distinção entre oceano vermelho e oceano azul, e o conceito de inovação de valor.
@@ -93,3 +91,11 @@ Sugestão: 9 sessões, uma por capítulo. Livro de leitura acessível e bem exem
 - **Antes da Sessão 7:** revisar os capítulos 3, 4, 5 e 6 juntos, escrevendo em uma página só a sequência completa de formulação da estratégia (fronteiras → panorama geral → não-clientes → sequência de validação), já que a Parte 3 pressupõe essa sequência internalizada.
 - **Antes da Sessão 9:** revisão completa de memória dos quatro obstáculos organizacionais (capítulo 7) e do conceito de processo justo (capítulo 8), antes de entrar nos capítulos finais sobre sustentação e armadilhas.
 - **Uma semana após terminar o livro:** revisão final focada no Modelo de Quatro Ações e na sequência estratégica (capítulos 2 e 6) — são as duas ferramentas mais aplicáveis na prática e as que mais se perdem com o tempo se não forem exercitadas de novo com um exemplo diferente do usado durante a leitura.
+
+## Tese central (leia só depois de terminar o livro)
+
+O argumento central do livro é uma crítica à lógica dominante de estratégia competitiva baseada em disputar posição dentro de um setor já existente. Os autores chamam esses mercados saturados de "oceanos vermelhos" — espaços onde as regras do jogo são conhecidas, os concorrentes lutam pela mesma fatia de demanda e o crescimento é limitado justamente pela intensidade da rivalidade. Em contraste, "oceanos azuis" são espaços de mercado ainda não explorados, criados quando uma empresa gera demanda nova em vez de brigar por demanda existente. A tese é sustentada por um estudo de 150 movimentos estratégicos ao longo de mais de 100 anos e cerca de 30 setores.
+
+O conceito técnico central é a "inovação de valor": diferente da inovação tecnológica pura ou da simples diferenciação, inovação de valor ocorre quando uma empresa consegue, ao mesmo tempo, reduzir custos e aumentar o valor entregue ao cliente — rompendo o trade-off tradicional entre valor e custo que domina a competição em oceanos vermelhos. A ferramenta mais conhecida do livro para operacionalizar isso é o Quadro Estratégico (Strategy Canvas), combinado com o Modelo de Quatro Ações — eliminar, reduzir, elevar, criar — que orienta a reconstrução dos fatores de competição de um setor.
+
+A estrutura do livro segue uma progressão prática deliberada: primeiro estabelece os conceitos e ferramentas analíticas (o que é um oceano azul e como visualizá-lo), depois detalha os princípios de formulação da estratégia (como reconstruir fronteiras de mercado, focar no panorama geral em vez de números, alcançar demanda não explorada e acertar a sequência estratégica), e por fim trata da execução — como superar obstáculos organizacionais, embutir a execução na própria formulação da estratégia, alinhar valor/lucro/pessoas e sustentar o oceano azul ao longo do tempo, evitando armadilhas comuns de retorno ao pensamento de oceano vermelho.

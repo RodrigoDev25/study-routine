@@ -2,15 +2,13 @@
 
 ## Sobre o livro
 
-**Autor:** Roger Fisher e William Ury (edições posteriores com Bruce Patton como coautor), fundadores do Harvard Negotiation Project
-**Ano de publicação original:** 1981 (título original: "Getting to Yes: Negotiating Agreement Without Giving In"; 2ª edição 1991, 3ª edição 2011, ambas com Bruce Patton)
-**Categoria temática:** liderança-relações (o livro trata de negociação como habilidade relacional aplicável a qualquer contexto — trabalho, família, diplomacia —, não é um manual de tática comercial nem de estratégia de mercado)
+**Autor:** Roger Fisher e William Ury (edições posteriores com Bruce Patton como coautor), fundadores do Harvard Negotiation Project  
+**Ano de publicação original:** 1981 (título original: "Getting to Yes: Negotiating Agreement Without Giving In"; 2ª edição 1991, 3ª edição 2011, ambas com Bruce Patton)  
+**Edição usada neste plano:** não informada. Confira o sumário do seu exemplar antes da primeira sessão.  
+**Categoria temática:** Liderança e Relações (o livro trata de negociação como habilidade relacional aplicável a qualquer contexto — trabalho, família, diplomacia —, não é um manual de tática comercial nem de estratégia de mercado)  
+**Tipo e dificuldade:** prático; introdutória a intermediária
 
-O livro nasce de uma constatação simples: a maioria das pessoas negocia por posições — cada lado anuncia uma exigência e cede aos poucos até um meio-termo —, e esse método, chamado de "negociação posicional", tende a produzir acordos ruins, é ineficiente e prejudica a relação entre as partes, especialmente quando alguém adota postura branda (que cede demais) ou dura (que ganha à custa da relação). A partir dessa crítica, os autores do Harvard Negotiation Project propõem uma alternativa: a **negociação baseada em princípios**, que decide questões pelo mérito em vez de por um jogo de vontades.
-
-O método se sustenta em quatro elementos que funcionam como um sistema integrado: separar as pessoas do problema (tratando a relação e a questão substantiva de forma distinta), focar em interesses e não em posições declaradas (perguntando "por quê" cada lado quer o que diz querer), inventar opções de ganho mútuo antes de decidir (ampliando o bolo antes de dividi-lo) e insistir em critérios objetivos e independentes da vontade de qualquer das partes para resolver diferenças remanescentes. O livro argumenta que esse método produz acordos mais sábios, mais eficientes de alcançar e que preservam — ou até fortalecem — a relação entre as partes, ao contrário da barganha posicional.
-
-Na parte final, os autores respondem a objeções práticas inevitáveis: o que fazer quando a outra parte é mais poderosa (desenvolvendo uma BATNA — a melhor alternativa a um acordo negociado), quando a outra parte não quer usar o método (a chamada "jiu-jítsu de negociação") e quando a outra parte usa táticas sujas ou manipulação (como nomear e neutralizar essas táticas sem abandonar os princípios).
+O livro trata de como negociar sem ceder em tudo e sem transformar a conversa em disputa. Apresenta um método para acordos no trabalho, na família e entre empresas.
 
 ## Estrutura do livro
 
@@ -83,3 +81,11 @@ O método do livro é deliberadamente sequencial e cumulativo: os quatro element
 - **Antes do Bloco 5:** revisar os Blocos 2, 3 e 4 (pessoas, interesses, opções) em conjunto, praticando aplicá-los junto a uma única situação hipotética antes de introduzir critérios objetivos — os quatro elementos do método funcionam como sistema integrado.
 - **Antes do Bloco 7:** revisar o Bloco 6 (BATNA) antes de entrar no jiu-jítsu de negociação — saber sua própria alternativa é pré-requisito para negociar com confiança diante de resistência da outra parte.
 - **Depois de terminar o livro:** revisão final integrando os 8 blocos — escolha uma negociação real (passada ou futura) e escreva, de memória e sem reabrir o livro, como aplicaria cada um dos quatro elementos do método (Blocos 2-5) e como responderia a cada uma das três objeções da Parte III (Blocos 6-8) nesse caso específico; só depois confira contra as anotações originais.
+
+## Tese central (leia só depois de terminar o livro)
+
+O livro nasce de uma constatação simples: a maioria das pessoas negocia por posições — cada lado anuncia uma exigência e cede aos poucos até um meio-termo —, e esse método, chamado de "negociação posicional", tende a produzir acordos ruins, é ineficiente e prejudica a relação entre as partes, especialmente quando alguém adota postura branda (que cede demais) ou dura (que ganha à custa da relação). A partir dessa crítica, os autores do Harvard Negotiation Project propõem uma alternativa: a **negociação baseada em princípios**, que decide questões pelo mérito em vez de por um jogo de vontades.
+
+O método se sustenta em quatro elementos que funcionam como um sistema integrado: separar as pessoas do problema (tratando a relação e a questão substantiva de forma distinta), focar em interesses e não em posições declaradas (perguntando "por quê" cada lado quer o que diz querer), inventar opções de ganho mútuo antes de decidir (ampliando o bolo antes de dividi-lo) e insistir em critérios objetivos e independentes da vontade de qualquer das partes para resolver diferenças remanescentes. O livro argumenta que esse método produz acordos mais sábios, mais eficientes de alcançar e que preservam — ou até fortalecem — a relação entre as partes, ao contrário da barganha posicional.
+
+Na parte final, os autores respondem a objeções práticas inevitáveis: o que fazer quando a outra parte é mais poderosa (desenvolvendo uma BATNA — a melhor alternativa a um acordo negociado), quando a outra parte não quer usar o método (a chamada "jiu-jítsu de negociação") e quando a outra parte usa táticas sujas ou manipulação (como nomear e neutralizar essas táticas sem abandonar os princípios).

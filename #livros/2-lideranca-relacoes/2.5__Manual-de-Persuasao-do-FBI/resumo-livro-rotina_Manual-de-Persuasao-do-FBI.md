@@ -1,16 +1,14 @@
-# Manual de Persuasão do FBI (The Like Switch) — Resumo e Rotina de Estudo
+# Manual de Persuasão do FBI — Resumo e Rotina de Estudo
 
 ## Sobre o livro
 
-**Autor:** Jack Schafer, Ph.D. (ex-agente especial do FBI, analista comportamental do Programa de Análise Comportamental da Divisão de Segurança Nacional), em coautoria com Marvin Karlins, Ph.D.
-**Ano de publicação original:** 2015 (título original: "The Like Switch: An Ex-FBI Agent's Guide to Influencing, Attracting, and Winning People Over")
-**Categoria temática:** liderança-relações (o livro é sobre construção de rapport, confiança e conexão interpessoal no dia a dia — não é um manual de negociação técnica nem de estratégia corporativa)
+**Autor:** Jack Schafer, Ph.D. (ex-agente especial do FBI, analista comportamental do Programa de Análise Comportamental da Divisão de Segurança Nacional), em coautoria com Marvin Karlins, Ph.D.  
+**Ano de publicação original:** 2015 (título original: "The Like Switch: An Ex-FBI Agent's Guide to Influencing, Attracting, and Winning People Over")  
+**Edição usada neste plano:** não informada. Confira o sumário do seu exemplar antes da primeira sessão.  
+**Categoria temática:** Liderança e Relações (o livro é sobre construção de rapport, confiança e conexão interpessoal no dia a dia — não é um manual de negociação técnica nem de estratégia corporativa)  
+**Tipo e dificuldade:** prático; introdutória
 
-Schafer parte de sua experiência recrutando espiões e conduzindo interrogatórios para extrair um conjunto de técnicas comportamentais aplicáveis a qualquer relação cotidiana: como conquistar confiança rapidamente, ler sinais não verbais de abertura ou rejeição, e construir proximidade de forma deliberada em vez de esperar que aconteça por acaso. O eixo central do livro é a "Fórmula da Amizade": toda relação — curta ou longa, superficial ou profunda — é determinada pela combinação de proximidade, frequência, duração e intensidade do contato, e essas quatro variáveis podem ser geridas conscientemente.
-
-A partir dessa fórmula, o livro constrói um repertório prático organizado em camadas: primeiro, como emitir e reconhecer sinais não verbais de "amigo" ou "inimigo" antes mesmo de qualquer palavra ser dita; depois, como usar a "Regra de Ouro da Amizade" (as pessoas gostam de quem demonstra gostar delas primeiro) e as chamadas "leis da atração" para acelerar a formação de vínculo; em seguida, como usar linguagem verbal (perguntas abertas, escuta ativa, autorrevelação gradual) para aprofundar proximidade; e finalmente, como sustentar relações de longo prazo através de comportamentos consistentes de cuidado e apoio (o acrônimo CARE aparece nesse ponto do livro).
-
-O livro fecha discutindo os limites e riscos de aplicar essas mesmas técnicas em relações mediadas por tecnologia (redes sociais, mensagens), reconhecendo que parte do repertório não verbal central ao método perde eficácia quando a interação não é presencial.
+Um ex-agente do FBI descreve como as pessoas criam simpatia e confiança, do primeiro contato às relações longas. Serve a quem lida com clientes, equipes e desconhecidos.
 
 ## Estrutura do livro
 
@@ -75,3 +73,11 @@ O livro é curto, prático e organizado em sequência lógica de aplicação —
 - **Antes do Bloco 5:** revisar Blocos 1 a 4 em conjunto, escrevendo de memória a Fórmula da Amizade e pelo menos uma lei da atração, antes de avançar para a comunicação verbal do Bloco 5.
 - **Antes do Bloco 7:** revisar os Blocos 5 e 6 (comunicação verbal e construção de proximidade) — o CARE do Bloco 7 depende diretamente de já saber sustentar conversas abertas e autorrevelação recíproca.
 - **Depois de terminar o livro:** revisão final integrando os 8 blocos — escrever, de memória, como aplicaria a Fórmula da Amizade (Bloco 1), um sinal não verbal (Bloco 2) e um componente do CARE (Bloco 7) a uma relação específica que você quer desenvolver ou fortalecer, e só depois conferir contra as anotações originais.
+
+## Tese central (leia só depois de terminar o livro)
+
+Schafer parte de sua experiência recrutando espiões e conduzindo interrogatórios para extrair um conjunto de técnicas comportamentais aplicáveis a qualquer relação cotidiana: como conquistar confiança rapidamente, ler sinais não verbais de abertura ou rejeição, e construir proximidade de forma deliberada em vez de esperar que aconteça por acaso. O eixo central do livro é a "Fórmula da Amizade": toda relação — curta ou longa, superficial ou profunda — é determinada pela combinação de proximidade, frequência, duração e intensidade do contato, e essas quatro variáveis podem ser geridas conscientemente.
+
+A partir dessa fórmula, o livro constrói um repertório prático organizado em camadas: primeiro, como emitir e reconhecer sinais não verbais de "amigo" ou "inimigo" antes mesmo de qualquer palavra ser dita; depois, como usar a "Regra de Ouro da Amizade" (as pessoas gostam de quem demonstra gostar delas primeiro) e as chamadas "leis da atração" para acelerar a formação de vínculo; em seguida, como usar linguagem verbal (perguntas abertas, escuta ativa, autorrevelação gradual) para aprofundar proximidade; e finalmente, como sustentar relações de longo prazo através de comportamentos consistentes de cuidado e apoio (o acrônimo CARE aparece nesse ponto do livro).
+
+O livro fecha discutindo os limites e riscos de aplicar essas mesmas técnicas em relações mediadas por tecnologia (redes sociais, mensagens), reconhecendo que parte do repertório não verbal central ao método perde eficácia quando a interação não é presencial.

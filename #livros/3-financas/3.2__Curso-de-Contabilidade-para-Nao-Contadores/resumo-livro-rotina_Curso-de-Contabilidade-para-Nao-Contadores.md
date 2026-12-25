@@ -2,15 +2,13 @@
 
 ## Sobre o livro
 
-**Autores:** Sérgio de Iudícibus e José Carlos Marion (ambos professores renomados de contabilidade no Brasil, com Iudícibus reconhecido como uma das maiores referências acadêmicas da área contábil no país)
-**Ano de publicação:** obra com múltiplas edições revisadas ao longo das décadas (a mais recente localizada é a 9ª edição, atualizada conforme as normas internacionais IFRS/CPC/NBC); não foi possível confirmar com segurança o ano da 1ª edição original nas fontes consultadas
-**Categoria temática:** finanças (o livro é um texto didático de contabilidade voltado a leitores de fora da área — administração, economia, direito, engenharia —, focado em entender e usar demonstrações contábeis, não em formar contadores técnicos)
+**Autores:** Sérgio de Iudícibus e José Carlos Marion (ambos professores renomados de contabilidade no Brasil, com Iudícibus reconhecido como uma das maiores referências acadêmicas da área contábil no país)  
+**Ano de publicação original:** obra com múltiplas edições revisadas ao longo das décadas (a mais recente localizada é a 9ª edição, atualizada conforme as normas internacionais IFRS/CPC/NBC); não foi possível confirmar com segurança o ano da 1ª edição original nas fontes consultadas  
+**Edição usada neste plano:** 9ª edição (GEN Atlas, 2022).  
+**Categoria temática:** Finanças (o livro é um texto didático de contabilidade voltado a leitores de fora da área — administração, economia, direito, engenharia —, focado em entender e usar demonstrações contábeis, não em formar contadores técnicos)  
+**Tipo e dificuldade:** técnico; introdutória a intermediária
 
-O livro nasce de um propósito explícito e incomum entre livros de contabilidade: não formar contadores, mas formar **usuários** competentes da contabilidade — profissionais de administração, economia, direito e engenharia que precisam ler, interpretar e tomar decisões a partir de relatórios contábeis, sem necessariamente saber produzi-los tecnicamente. Por isso, Iudícibus e Marion evitam jargão excessivo e desmistificam conceitos tradicionalmente vistos como inacessíveis, sem abrir mão de precisão técnica nem de atualização normativa (o livro incorpora aspectos da Lei das Sociedades por Ações, convergência às normas internacionais IFRS, balanço social, valor adicionado e fluxo de caixa).
-
-A tese central do livro é que contabilidade não é um fim em si — é um sistema de coleta, mensuração monetária e sumarização de dados econômicos que existe para subsidiar tomada de decisão, tanto interna (gerência) quanto externa (investidores, credores, fisco). A partir dessa premissa, o livro constrói progressivamente a capacidade do leitor de interpretar as principais demonstrações financeiras obrigatórias e não obrigatórias — do balanço patrimonial ao fluxo de caixa —, seguidas de ferramentas de análise (quocientes financeiros) e de uma introdução a contabilidade de custos, voltada a decisões gerenciais.
-
-O texto é organizado como material didático de curso universitário: cada capítulo aborda uma demonstração ou tema específico, muitas vezes fechando com exercícios de provas reais aplicadas em instituições como USP, FGV e PUC, o que reforça seu caráter de curso estruturado e progressivo, não de leitura de lazer.
+O livro ensina a ler e usar as demonstrações contábeis de uma empresa sem formar contadores. Serve a quem precisa decidir com base em balanço, resultado, caixa e custos.
 
 ## Estrutura do livro
 
@@ -85,5 +83,14 @@ Este é um livro didático técnico, não narrativo, com 16 capítulos que segue
 - **Antes do Bloco 8:** revisar os Blocos 2 a 7 em conjunto, escrevendo de memória uma lista com as demonstrações financeiras e os conceitos de custo já cobertos, antes de ler a síntese do ciclo contábil.
 - **Depois de terminar o livro:** revisão final integrando todos os blocos — pegue um conjunto simples de transações hipotéticas e tente, de memória e sem consultar o livro, produzir um balanço patrimonial e uma DRE básicos a partir delas; só depois confira contra as anotações originais dos Blocos 2 e 3.
 
-### Notas de pesquisa
+## Tese central (leia só depois de terminar o livro)
+
+O livro nasce de um propósito explícito e incomum entre livros de contabilidade: não formar contadores, mas formar **usuários** competentes da contabilidade — profissionais de administração, economia, direito e engenharia que precisam ler, interpretar e tomar decisões a partir de relatórios contábeis, sem necessariamente saber produzi-los tecnicamente. Por isso, Iudícibus e Marion evitam jargão excessivo e desmistificam conceitos tradicionalmente vistos como inacessíveis, sem abrir mão de precisão técnica nem de atualização normativa (o livro incorpora aspectos da Lei das Sociedades por Ações, convergência às normas internacionais IFRS, balanço social, valor adicionado e fluxo de caixa).
+
+A tese central do livro é que contabilidade não é um fim em si — é um sistema de coleta, mensuração monetária e sumarização de dados econômicos que existe para subsidiar tomada de decisão, tanto interna (gerência) quanto externa (investidores, credores, fisco). A partir dessa premissa, o livro constrói progressivamente a capacidade do leitor de interpretar as principais demonstrações financeiras obrigatórias e não obrigatórias — do balanço patrimonial ao fluxo de caixa —, seguidas de ferramentas de análise (quocientes financeiros) e de uma introdução a contabilidade de custos, voltada a decisões gerenciais.
+
+O texto é organizado como material didático de curso universitário: cada capítulo aborda uma demonstração ou tema específico, muitas vezes fechando com exercícios de provas reais aplicadas em instituições como USP, FGV e PUC, o que reforça seu caráter de curso estruturado e progressivo, não de leitura de lazer.
+
+## Notas de pesquisa
+
 Não foi possível confirmar com segurança o ano da primeira edição original do livro nas fontes consultadas — apenas que a obra está atualmente em sua 9ª edição, revisada conforme as normas internacionais IFRS e os pronunciamentos do CPC. A estrutura de 16 capítulos apresentada aqui foi confirmada a partir do sumário do livro de exercícios que acompanha o livro-texto; recomenda-se conferir a numeração exata dos capítulos na edição específica que você está usando, já que edições diferentes podem reorganizar ligeiramente a ordem.

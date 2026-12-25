@@ -2,15 +2,13 @@
 
 ## Sobre o livro
 
-**Autores:** Brian W. Kernighan e Dennis M. Ritchie (Ritchie é o próprio criador da linguagem C e coautor do sistema operacional Unix; o livro é conhecido popularmente como "K&R")
-**Ano de publicação original:** 1978 (1ª edição); 1988 (2ª edição, atualizada para o padrão ANSI C, que é a referência ainda hoje)
-**Categoria temática:** tecnologia (referência clássica e definitiva sobre a linguagem C, escrita pelos próprios criadores da linguagem)
+**Autores:** Brian W. Kernighan e Dennis M. Ritchie (Ritchie é o próprio criador da linguagem C e coautor do sistema operacional Unix; o livro é conhecido popularmente como "K&R")  
+**Ano de publicação original:** 1978 (1ª edição); 1988 (2ª edição, atualizada para o padrão ANSI C, que é a referência ainda hoje)  
+**Edição usada neste plano:** 2ª edição (ANSI C).  
+**Categoria temática:** Tecnologia (referência clássica e definitiva sobre a linguagem C, escrita pelos próprios criadores da linguagem)  
+**Tipo e dificuldade:** técnico, com exercícios; intermediária a avançada
 
-Este não é um livro de "conceitos gerais de programação" como os manuais introdutórios de lógica — é a referência definitiva sobre uma linguagem específica, escrita pelas pessoas que a criaram. Kernighan e Ritchie assumem que o leitor já tem alguma experiência prévia com programação (mesmo que básica) e organizam o livro em duas partes claramente distintas: um capítulo tutorial inicial, que apresenta rapidamente os elementos essenciais da linguagem através de programas completos e funcionais, e uma sequência de capítulos temáticos que aprofundam, com rigor e formalidade bem maiores, cada aspecto específico da linguagem — tipos, controle de fluxo, funções, ponteiros, estruturas, entrada/saída e a interface com o sistema Unix.
-
-A tese implícita do livro é que a melhor forma de aprender uma linguagem de programação é através de programas reais e completos, não fragmentos isolados de sintaxe — por isso o Capítulo 1 já apresenta programas funcionais (como o clássico "hello, world" e um conversor de temperatura) antes mesmo de explicar formalmente cada elemento usado. A linguagem C, segundo os próprios autores, se destaca por economia de expressão, controle de fluxo moderno, um conjunto rico de operadores e ausência de restrições que a tornam mais flexível do que linguagens aparentemente mais "poderosas" — e é justamente essa flexibilidade que exige do programador rigor e disciplina, temas que o livro reforça constantemente através de exemplos e exercícios.
-
-O ponto mais desafiador do livro para a maioria dos leitores costuma ser o Capítulo 5 (Ponteiros e Vetores), que introduz um dos conceitos mais característicos e ao mesmo tempo mais difíceis de C — a relação estreita entre ponteiros e arrays —, fundamental para entender manipulação de memória, strings e estruturas de dados dinâmicas na linguagem.
+O livro apresenta a linguagem C com programas curtos e completos, do primeiro exemplo à interface com o sistema Unix. Pressupõe noções básicas de programação.
 
 ## Estrutura do livro
 
@@ -75,3 +73,11 @@ O próprio texto se declara em duas camadas: o Capítulo 1 é uma introdução t
 - **Antes do Bloco 5:** revisar os Blocos 3 e 4 (controle de fluxo e funções) em conjunto, escrevendo de memória um pequeno programa que combine laços e pelo menos uma função — ponteiros e vetores (Bloco 5) aparecem quase sempre dentro de funções que os percorrem com laços.
 - **Antes do Bloco 7:** revisar os Blocos 5 e 6 (ponteiros/vetores e estruturas) juntos — a manipulação de arquivos do Bloco 7 frequentemente envolve buffers (vetores) e estruturas para representar registros de dados.
 - **Depois de terminar o livro:** revisão final integrando os 8 blocos — escreva, sem consultar o livro, um programa C completo e razoavelmente pequeno (por exemplo, um contador de palavras de um arquivo texto) que use ao menos uma função, uma estrutura, manipulação de ponteiros e leitura de arquivo; só depois confira contra as anotações originais de cada bloco.
+
+## Tese central (leia só depois de terminar o livro)
+
+Este não é um livro de "conceitos gerais de programação" como os manuais introdutórios de lógica — é a referência definitiva sobre uma linguagem específica, escrita pelas pessoas que a criaram. Kernighan e Ritchie assumem que o leitor já tem alguma experiência prévia com programação (mesmo que básica) e organizam o livro em duas partes claramente distintas: um capítulo tutorial inicial, que apresenta rapidamente os elementos essenciais da linguagem através de programas completos e funcionais, e uma sequência de capítulos temáticos que aprofundam, com rigor e formalidade bem maiores, cada aspecto específico da linguagem — tipos, controle de fluxo, funções, ponteiros, estruturas, entrada/saída e a interface com o sistema Unix.
+
+A tese implícita do livro é que a melhor forma de aprender uma linguagem de programação é através de programas reais e completos, não fragmentos isolados de sintaxe — por isso o Capítulo 1 já apresenta programas funcionais (como o clássico "hello, world" e um conversor de temperatura) antes mesmo de explicar formalmente cada elemento usado. A linguagem C, segundo os próprios autores, se destaca por economia de expressão, controle de fluxo moderno, um conjunto rico de operadores e ausência de restrições que a tornam mais flexível do que linguagens aparentemente mais "poderosas" — e é justamente essa flexibilidade que exige do programador rigor e disciplina, temas que o livro reforça constantemente através de exemplos e exercícios.
+
+O ponto mais desafiador do livro para a maioria dos leitores costuma ser o Capítulo 5 (Ponteiros e Vetores), que introduz um dos conceitos mais característicos e ao mesmo tempo mais difíceis de C — a relação estreita entre ponteiros e arrays —, fundamental para entender manipulação de memória, strings e estruturas de dados dinâmicas na linguagem.

@@ -2,15 +2,13 @@
 
 ## Sobre o livro
 
-**Autores:** Peter Thiel (com Blake Masters)
-**Ano de publicação original:** 2014 (título original: *Zero to One: Notes on Startups, or How to Build the Future*), baseado em um curso que Thiel deu em Stanford em 2012.
-**Categoria temática:** Estratégia e inovação
+**Autores:** Peter Thiel (com Blake Masters)  
+**Ano de publicação original:** 2014 (título original: *Zero to One: Notes on Startups, or How to Build the Future*), baseado em um curso que Thiel deu em Stanford em 2012.  
+**Edição usada neste plano:** não informada. Confira o sumário do seu exemplar antes da primeira sessão.  
+**Categoria temática:** Estratégia e Inovação  
+**Tipo e dificuldade:** conceitual, em forma de ensaio; intermediária
 
-O argumento central do livro é uma distinção entre dois tipos de progresso: progresso horizontal (ou extensivo), que consiste em copiar coisas que já funcionam — ir de 1 a n — e progresso vertical (ou intensivo), que consiste em fazer algo genuinamente novo — ir de 0 a 1. Thiel argumenta que a globalização, por si só, sem novas tecnologias, não é sustentável nem suficiente para o progresso real; o que importa é criar o que ainda não existe. Essa distinção é a lente usada para revisar praticamente todos os temas do livro: competição, timing de mercado, formação de equipe, distribuição e o papel do fundador.
-
-Uma segunda tese, mais provocadora, é que competição destrói lucro e que o objetivo de um empreendedor deveria ser construir um monopólio — não no sentido de prática predatória ou ilegal, mas no sentido de criar algo tão diferenciado que a empresa efetivamente não tenha concorrentes diretos. Para Thiel, empresas verdadeiramente bem-sucedidas escondem seu sucesso justamente para não atrair competição, e a ideologia que celebra a competição acirrada como sinal de saúde de mercado é, na prática, um convite à destruição de valor. O livro também dedica capítulos a temas mais táticos e menos óbvios à primeira vista — como a importância de "segredos" (verdades importantes que poucos acreditam), a mecânica de formação de equipes fundadoras, distribuição e vendas, e o papel decisivo (e muitas vezes desconfortável) da figura do fundador.
-
-Diferente de outros livros de estratégia mais sistemáticos, "De Zero a Um" é estruturado como uma sequência de ensaios curtos e interligados, sem divisão formal em partes. Os primeiros capítulos estabelecem a tese central sobre progresso e monopólio; os capítulos do meio tratam de tática — segredos, formação de equipe, vendas, tecnologia versus globalização; e os últimos capítulos voltam a temas mais amplos sobre o papel do fundador e o futuro do progresso tecnológico. É um livro mais amplo do que sistemático, o que exige do leitor a tarefa de conectar os fios entre capítulos que, à primeira vista, parecem tratar de assuntos distintos.
+O livro discute o que diferencia criar algo novo de repetir o que já existe, e que perguntas um fundador precisa responder. Serve a quem pensa em abrir ou avaliar uma empresa de tecnologia.
 
 ## Estrutura do livro
 
@@ -88,3 +86,11 @@ Sugestão: 8 sessões, agrupando os 14 capítulos em pares temáticos, mais uma 
 - **Antes da Sessão 6:** revisar os capítulos 7, 8, 9 e 10 juntos, escrevendo em uma página só como os conceitos de "segredo" e "lei de potência" se conectam às decisões de fundação e formação de equipe.
 - **Antes da Sessão 8:** revisão completa de memória dos capítulos 3, 4 e 8 (monopólio, competição e segredos) — são os três conceitos que sustentam a conclusão do livro.
 - **Uma semana após terminar o livro:** revisão final focada nos capítulos 1, 4 e 8 (progresso vertical, crítica à competição e segredos) — são os conceitos mais frequentemente citados fora de contexto em resumos populares do livro, e os que mais vale a pena fixar com precisão.
+
+## Tese central (leia só depois de terminar o livro)
+
+O argumento central do livro é uma distinção entre dois tipos de progresso: progresso horizontal (ou extensivo), que consiste em copiar coisas que já funcionam — ir de 1 a n — e progresso vertical (ou intensivo), que consiste em fazer algo genuinamente novo — ir de 0 a 1. Thiel argumenta que a globalização, por si só, sem novas tecnologias, não é sustentável nem suficiente para o progresso real; o que importa é criar o que ainda não existe. Essa distinção é a lente usada para revisar praticamente todos os temas do livro: competição, timing de mercado, formação de equipe, distribuição e o papel do fundador.
+
+Uma segunda tese, mais provocadora, é que competição destrói lucro e que o objetivo de um empreendedor deveria ser construir um monopólio — não no sentido de prática predatória ou ilegal, mas no sentido de criar algo tão diferenciado que a empresa efetivamente não tenha concorrentes diretos. Para Thiel, empresas verdadeiramente bem-sucedidas escondem seu sucesso justamente para não atrair competição, e a ideologia que celebra a competição acirrada como sinal de saúde de mercado é, na prática, um convite à destruição de valor. O livro também dedica capítulos a temas mais táticos e menos óbvios à primeira vista — como a importância de "segredos" (verdades importantes que poucos acreditam), a mecânica de formação de equipes fundadoras, distribuição e vendas, e o papel decisivo (e muitas vezes desconfortável) da figura do fundador.
+
+Diferente de outros livros de estratégia mais sistemáticos, "De Zero a Um" é estruturado como uma sequência de ensaios curtos e interligados, sem divisão formal em partes. Os primeiros capítulos estabelecem a tese central sobre progresso e monopólio; os capítulos do meio tratam de tática — segredos, formação de equipe, vendas, tecnologia versus globalização; e os últimos capítulos voltam a temas mais amplos sobre o papel do fundador e o futuro do progresso tecnológico. É um livro mais amplo do que sistemático, o que exige do leitor a tarefa de conectar os fios entre capítulos que, à primeira vista, parecem tratar de assuntos distintos.

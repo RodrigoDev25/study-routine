@@ -1,14 +1,14 @@
-# Não Me Faça Pensar (Revisitado) — Resumo e Rotina de Estudo
+# Não Me Faça Pensar — Resumo e Rotina de Estudo
 
 ## Sobre o livro
 
-**Autor:** Steve Krug.
-**Ano:** primeira edição em 2000; segunda edição em 2006; a edição mais recente e mais difundida hoje é a terceira, "Não Me Faça Pensar, Revisitado" (no Brasil também chamada de "Atualizado"), de 2014, que adicionou capítulos sobre usabilidade móvel, acessibilidade e como implementar usabilidade dentro de uma organização.
-**Categoria temática:** tecnologia — o livro trata de design de interfaces digitais (sites e, na edição revisada, aplicativos móveis); não é sobre uma tecnologia específica de implementação, mas sobre um princípio de projeto aplicado a produtos digitais, o que o mantém dentro dessa categoria em vez de estratégia-inovação (não é sobre modelos de negócio) ou liderança-relações (não é sobre gestão de pessoas).
+**Autor:** Steve Krug.  
+**Ano de publicação original:** primeira edição em 2000; segunda edição em 2006; a edição mais recente e mais difundida hoje é a terceira, "Não Me Faça Pensar, Revisitado" (no Brasil também chamada de "Atualizado"), de 2014, que adicionou capítulos sobre usabilidade móvel, acessibilidade e como implementar usabilidade dentro de uma organização.  
+**Edição usada neste plano:** 3ª edição, "Revisitado" (2014), com 13 capítulos.  
+**Categoria temática:** Tecnologia — o livro trata de design de interfaces digitais (sites e, na edição revisada, aplicativos móveis); não é sobre uma tecnologia específica de implementação, mas sobre um princípio de projeto aplicado a produtos digitais, o que o mantém dentro dessa categoria em vez de estratégia-inovação (não é sobre modelos de negócio) ou liderança-relações (não é sobre gestão de pessoas).  
+**Tipo e dificuldade:** prático; introdutória
 
-O livro defende uma tese única e deliberadamente simples: uma interface bem projetada não deveria exigir esforço mental do usuário para ser compreendida — daí o título, que é a "Primeira Lei de Usabilidade de Krug". Ele argumenta que os usuários não leem páginas com atenção, não avaliam todas as opções antes de agir e não entendem como as coisas funcionam por baixo dos panos: eles escaneiam em busca de palavras-chave, clicam na primeira opção razoável que encontram ("satisficing", um comportamento de tomada de decisão sob pressão de tempo) e vão se virando por tentativa e erro sem se preocupar em entender o sistema completo. Krug usa isso como base para derivar um pequeno conjunto de princípios práticos — hierarquia visual clara, convenções de design, navegação consistente, texto enxuto — que reduzem o "custo cognitivo" de usar qualquer interface.
-
-Um traço particular do livro, que o diferencia de manuais de design mais teóricos, é que Krug insiste em testes de usabilidade baratos e informais como a ferramenta definitiva para resolver debates de design, em vez de opiniões pessoais ou preferências estéticas — ele argumenta que a maioria das discussões sobre "o que é mais usável" são desperdício de tempo que poderiam ser resolvidas observando três ou quatro usuários reais tentando usar o produto. O livro foi escrito propositalmente curto e sem jargão técnico, para ser lido de uma vez e aplicado por qualquer pessoa envolvida em construir um site ou aplicativo, não apenas por especialistas em usabilidade.
+O livro pergunta por que algumas telas são fáceis de usar e outras não, e o que fazer a respeito com pouco tempo e dinheiro. Serve a quem projeta ou programa sites e aplicativos.
 
 ## Estrutura do livro
 
@@ -107,3 +107,9 @@ Este é um livro curto e deliberadamente prático — Krug quer que os princípi
 - **Antes de iniciar o Bloco 5 (Navegação):** revise os Blocos 1 a 4 — a navegação é onde todos os princípios anteriores (autoevidência, hierarquia visual, escolhas óbvias, texto enxuto) se aplicam simultaneamente a um único conjunto de elementos.
 - **Antes de iniciar o Bloco 7 (Debates de Design e Testes):** revise o Bloco 6 (Página Inicial) — os conflitos de design mais comuns que testes de usabilidade resolvem costumam aparecer exatamente na disputa por espaço na página inicial.
 - **Antes de iniciar o Bloco 10 (Guia para os Perplexos):** revise todos os blocos anteriores em uma única sessão de síntese — este capítulo final pede que você já tenha internalizado os princípios para conseguir defendê-los de forma prática dentro de uma equipe.
+
+## Tese central (leia só depois de terminar o livro)
+
+O livro defende uma tese única e deliberadamente simples: uma interface bem projetada não deveria exigir esforço mental do usuário para ser compreendida — daí o título, que é a "Primeira Lei de Usabilidade de Krug". Ele argumenta que os usuários não leem páginas com atenção, não avaliam todas as opções antes de agir e não entendem como as coisas funcionam por baixo dos panos: eles escaneiam em busca de palavras-chave, clicam na primeira opção razoável que encontram ("satisficing", um comportamento de tomada de decisão sob pressão de tempo) e vão se virando por tentativa e erro sem se preocupar em entender o sistema completo. Krug usa isso como base para derivar um pequeno conjunto de princípios práticos — hierarquia visual clara, convenções de design, navegação consistente, texto enxuto — que reduzem o "custo cognitivo" de usar qualquer interface.
+
+Um traço particular do livro, que o diferencia de manuais de design mais teóricos, é que Krug insiste em testes de usabilidade baratos e informais como a ferramenta definitiva para resolver debates de design, em vez de opiniões pessoais ou preferências estéticas — ele argumenta que a maioria das discussões sobre "o que é mais usável" são desperdício de tempo que poderiam ser resolvidas observando três ou quatro usuários reais tentando usar o produto. O livro foi escrito propositalmente curto e sem jargão técnico, para ser lido de uma vez e aplicado por qualquer pessoa envolvida em construir um site ou aplicativo, não apenas por especialistas em usabilidade.

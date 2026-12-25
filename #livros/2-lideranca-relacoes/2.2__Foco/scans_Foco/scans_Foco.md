@@ -1,5 +1,7 @@
 # Scans
 
-Este diretório reúne os arquivos escaneados das páginas estudadas no papel.
+Páginas escritas à mão e escaneadas, em ordem de data.
 
-Padrão de nome dos arquivos: ver `aaaa-mm-dd_livro.md`.
+Nome dos arquivos: `AAAA-MM-DD_Foco.pdf` (ou `.jpg`, `.png`).
+
+Se houver mais de um arquivo no mesmo dia: `AAAA-MM-DD_Foco_Parte-1.pdf`.

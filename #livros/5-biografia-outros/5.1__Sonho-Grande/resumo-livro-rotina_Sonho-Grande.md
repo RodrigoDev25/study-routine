@@ -2,13 +2,13 @@
 
 ## Sobre o livro
 
-**Autora:** Cristiane Correa (jornalista especializada em negócios e gestão; prefácio da edição por Jim Collins).
-**Ano:** publicado originalmente em 2013 pela Editora Sextante.
-**Categoria temática:** biografia-outros — é uma biografia corporativa (narra a trajetória de três empresários e das empresas que construíram), não um manual de estratégia ou um estudo de caso estruturado por conceitos, o que a diferencia de um livro de negócios convencional.
+**Autora:** Cristiane Correa (jornalista especializada em negócios e gestão; prefácio da edição por Jim Collins).  
+**Ano de publicação original:** publicado originalmente em 2013 pela Editora Sextante.  
+**Edição usada neste plano:** Editora Sextante, 2013.  
+**Categoria temática:** Biografias e Outros — é uma biografia corporativa (narra a trajetória de três empresários e das empresas que construíram), não um manual de estratégia ou um estudo de caso estruturado por conceitos, o que a diferencia de um livro de negócios convencional.  
+**Tipo e dificuldade:** narrativo, biografia de negócios; introdutória
 
-O livro narra como Jorge Paulo Lemann, Marcel Telles e Beto Sicupira — três brasileiros que se conheceram ainda jovens — construíram, a partir de uma pequena corretora de valores (o Banco Garantia, fundado nos anos 1970), um dos maiores impérios empresariais já erguidos por brasileiros, culminando na fusão que criou a AB InBev (a maior cervejaria do mundo) e em aquisições internacionais como Burger King e Heinz. O argumento central da autora não é uma tese abstrata, mas a reconstrução de uma cultura de gestão específica — baseada em meritocracia agressiva, simplicidade operacional, dono do negócio (sentimento de propriedade dos gestores), e corte implacável de custos — e de como essa cultura, criada dentro do Garantia, foi replicada com sucesso em empresas de setores completamente diferentes (bancos, varejo, bebidas, fast food, alimentos).
-
-Vale registrar que o livro foi escrito com ampla colaboração de pessoas próximas ao trio (incluindo, indiretamente, dos próprios protagonistas, conhecidos por evitar entrevistas), o que o torna majoritariamente admirativo em tom — é importante ler com atenção crítica para a possibilidade de viés de sobrevivência (a narrativa é construída a partir do sucesso já consolidado) e de uma perspectiva predominantemente favorável ao modelo de gestão retratado.
+O livro conta a trajetória de Jorge Paulo Lemann, Marcel Telles e Beto Sicupira, do Banco Garantia às grandes aquisições internacionais.
 
 ## Estrutura do livro
 
@@ -93,3 +93,9 @@ Diferente de um livro técnico organizado por conceitos independentes, "Sonho Gr
 - **Antes de iniciar o Bloco 7 (Fusão com a Interbrew):** revise o Bloco 5 (Brahma e AmBev) — a lógica e a cultura da AmBev são a base que entra em contato (e em choque) com a cultura da Interbrew.
 - **Antes de iniciar o Bloco 8 (Aquisição da Anheuser-Busch):** revise o Bloco 1 — volte ao capítulo de abertura do livro e compare o que você sabia na primeira leitura com o que você entende agora, tendo visto toda a história que levou até ali.
 - **Ao final do Bloco 9:** dedique uma sessão extra, sem ler conteúdo novo, para reconstruir de memória a linha do tempo inteira do livro (do Garantia à Anheuser-Busch) em poucos minutos, sem consultar suas anotações primeiro — essa é a melhor forma de testar se você reteve a cadeia causal completa, que é o verdadeiro conteúdo de uma biografia narrativa como esta.
+
+## Tese central (leia só depois de terminar o livro)
+
+O livro narra como Jorge Paulo Lemann, Marcel Telles e Beto Sicupira — três brasileiros que se conheceram ainda jovens — construíram, a partir de uma pequena corretora de valores (o Banco Garantia, fundado nos anos 1970), um dos maiores impérios empresariais já erguidos por brasileiros, culminando na fusão que criou a AB InBev (a maior cervejaria do mundo) e em aquisições internacionais como Burger King e Heinz. O argumento central da autora não é uma tese abstrata, mas a reconstrução de uma cultura de gestão específica — baseada em meritocracia agressiva, simplicidade operacional, dono do negócio (sentimento de propriedade dos gestores), e corte implacável de custos — e de como essa cultura, criada dentro do Garantia, foi replicada com sucesso em empresas de setores completamente diferentes (bancos, varejo, bebidas, fast food, alimentos).
+
+Vale registrar que o livro foi escrito com ampla colaboração de pessoas próximas ao trio (incluindo, indiretamente, dos próprios protagonistas, conhecidos por evitar entrevistas), o que o torna majoritariamente admirativo em tom — é importante ler com atenção crítica para a possibilidade de viés de sobrevivência (a narrativa é construída a partir do sucesso já consolidado) e de uma perspectiva predominantemente favorável ao modelo de gestão retratado.

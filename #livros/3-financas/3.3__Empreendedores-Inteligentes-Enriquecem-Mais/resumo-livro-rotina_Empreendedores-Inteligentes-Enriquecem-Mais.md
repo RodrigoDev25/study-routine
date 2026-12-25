@@ -2,15 +2,13 @@
 
 ## Sobre o livro
 
-**Autor:** Gustavo Cerbasi (mestre em finanças pela USP, graduado em administração pública pela FGV-SP, consultor e maior referência brasileira em educação financeira, autor de "Casais Inteligentes Enriquecem Juntos")
-**Ano de publicação:** 2016 (Editora Sextante, 208 páginas)
-**Categoria temática:** finanças (o livro é especificamente sobre gestão financeira de pequenos negócios e empreendedores individuais, não sobre finanças pessoais nem sobre estratégia de crescimento de empresas maiores)
+**Autor:** Gustavo Cerbasi (mestre em finanças pela USP, graduado em administração pública pela FGV-SP, consultor e maior referência brasileira em educação financeira, autor de "Casais Inteligentes Enriquecem Juntos")  
+**Ano de publicação original:** 2016 (Editora Sextante, 208 páginas)  
+**Edição usada neste plano:** Editora Sextante, 2016.  
+**Categoria temática:** Finanças (o livro é especificamente sobre gestão financeira de pequenos negócios e empreendedores individuais, não sobre finanças pessoais nem sobre estratégia de crescimento de empresas maiores)  
+**Tipo e dificuldade:** prático; introdutória
 
-Cerbasi parte de um diagnóstico direto sobre o empreendedorismo brasileiro: em épocas de crise e desemprego, cresce o número de pessoas que abrem seu próprio negócio, mas a maioria concentra esforço no produto ou serviço e negligencia a parte financeira — seja por acreditar que "não precisa entender de números" seja por delegar isso inteiramente a terceiros sem acompanhar de perto. O livro argumenta que inteligência financeira não é opcional para quem empreende: é a diferença entre um negócio que sobrevive e cresce e um que fracassa por descontrole, mesmo tendo um bom produto.
-
-A partir desse diagnóstico, Cerbasi constrói um percurso prático que começa pela mentalidade certa (tratar o negócio como forma de investimento, não apenas como ocupação) e avança por temas estruturais recorrentes em pequenas empresas: a confusão entre finanças pessoais e da empresa (pessoa física vs. jurídica), a necessidade de um plano de negócios com base financeira sólida, o uso adequado do contador como parceiro estratégico e não apenas cumpridor de obrigações fiscais, e os riscos de recorrer a empréstimos genéricos em vez de linhas de financiamento adequadas ao propósito do negócio.
-
-Na segunda metade, o livro se volta para ferramentas de leitura e interpretação financeira: como usar números (não apenas sensação) para entender a real situação da empresa, os principais indicadores financeiros — rentabilidade, atividade e liquidez — e como calcular e usar o ponto de equilíbrio (o volume mínimo de vendas necessário para cobrir custos) como referência central de decisão. O livro termina capacitando o leitor a montar, com essas ferramentas, um mapeamento próprio da saúde financeira do negócio, servindo de base contínua para decisões futuras.
+O livro trata das finanças de quem tem um negócio pequeno: contas misturadas, preço, crédito, indicadores e plano. Serve a quem empreende e decide sem apoio de uma área financeira.
 
 ## Estrutura do livro
 
@@ -77,3 +75,15 @@ O livro segue uma progressão lógica clara: primeiro corrige a mentalidade e a 
 - **Antes do Bloco 5:** revisar os Blocos 3 e 4 (plano de negócios e uso do contador) juntos — a decisão entre empréstimo e financiamento (Bloco 5) costuma aparecer justamente ao executar um plano de negócios com apoio contábil.
 - **Antes do Bloco 7:** revisar o Bloco 6 (leitura de números) antes de entrar nos indicadores específicos — os indicadores do Bloco 7 são uma extensão direta da habilidade de interpretar números desenvolvida no Bloco 6.
 - **Depois de terminar o livro:** revisão final integrando todos os blocos — pegue um negócio real (seu ou hipotético) e tente, de memória e sem reabrir o livro, calcular seu ponto de equilíbrio (Bloco 8) e identificar um indicador de cada tipo (Bloco 7) que você usaria para acompanhá-lo; só depois confira contra as anotações originais.
+
+## Tese central (leia só depois de terminar o livro)
+
+Cerbasi parte de um diagnóstico direto sobre o empreendedorismo brasileiro: em épocas de crise e desemprego, cresce o número de pessoas que abrem seu próprio negócio, mas a maioria concentra esforço no produto ou serviço e negligencia a parte financeira — seja por acreditar que "não precisa entender de números" seja por delegar isso inteiramente a terceiros sem acompanhar de perto. O livro argumenta que inteligência financeira não é opcional para quem empreende: é a diferença entre um negócio que sobrevive e cresce e um que fracassa por descontrole, mesmo tendo um bom produto.
+
+A partir desse diagnóstico, Cerbasi constrói um percurso prático que começa pela mentalidade certa (tratar o negócio como forma de investimento, não apenas como ocupação) e avança por temas estruturais recorrentes em pequenas empresas: a confusão entre finanças pessoais e da empresa (pessoa física vs. jurídica), a necessidade de um plano de negócios com base financeira sólida, o uso adequado do contador como parceiro estratégico e não apenas cumpridor de obrigações fiscais, e os riscos de recorrer a empréstimos genéricos em vez de linhas de financiamento adequadas ao propósito do negócio.
+
+Na segunda metade, o livro se volta para ferramentas de leitura e interpretação financeira: como usar números (não apenas sensação) para entender a real situação da empresa, os principais indicadores financeiros — rentabilidade, atividade e liquidez — e como calcular e usar o ponto de equilíbrio (o volume mínimo de vendas necessário para cobrir custos) como referência central de decisão. O livro termina capacitando o leitor a montar, com essas ferramentas, um mapeamento próprio da saúde financeira do negócio, servindo de base contínua para decisões futuras.
+
+## Notas de pesquisa
+
+- A estrutura acima vem dos tópicos divulgados pela editora. A ordem e a numeração dos capítulos não foram confirmadas: confira o sumário do seu exemplar antes da primeira sessão e ajuste os blocos, se necessário.

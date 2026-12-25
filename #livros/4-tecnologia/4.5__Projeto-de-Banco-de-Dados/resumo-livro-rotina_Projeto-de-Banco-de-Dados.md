@@ -2,13 +2,13 @@
 
 ## Sobre o livro
 
-**Autor:** Carlos Alberto Heuser.
-**Ano:** primeira edição em 1998; o livro já passou por diversas edições (a mais recente é a 7ª, revisada e reorganizada, publicada pela Bookman/Grupo A). A estrutura de seis capítulos de conteúdo usada abaixo corresponde à organização consolidada do livro (presente pelo menos da 5ª à 6ª edição); a 7ª edição redistribuiu parte dos assuntos entre capítulos para deixar os objetivos de cada um mais claros, então confira o sumário do seu exemplar antes de começar, especialmente se for a edição mais nova.
-**Categoria temática:** tecnologia.
+**Autor:** Carlos Alberto Heuser.  
+**Ano de publicação original:** primeira edição em 1998; o livro já passou por diversas edições (a mais recente é a 7ª, revisada e reorganizada, publicada pela Bookman/Grupo A). A estrutura de seis capítulos de conteúdo usada abaixo corresponde à organização consolidada do livro (presente pelo menos da 5ª à 6ª edição); a 7ª edição redistribuiu parte dos assuntos entre capítulos para deixar os objetivos de cada um mais claros, então confira o sumário do seu exemplar antes de começar, especialmente se for a edição mais nova.  
+**Edição usada neste plano:** estrutura consolidada até a 6ª edição (Bookman). Confira o sumário do seu exemplar.  
+**Categoria temática:** Tecnologia.  
+**Tipo e dificuldade:** técnico e prático, com exercícios; intermediária
 
-O livro cobre duas etapas centrais do projeto de um banco de dados: a **modelagem conceitual**, usando a abordagem entidade-relacionamento (ER) na notação original de Peter Chen, e o **projeto lógico**, que transforma esse modelo conceitual em um modelo relacional implementável em um SGBD. Diferente de livros de fundamentos de banco de dados mais amplos (como Silberschatz ou Elmasri/Navathe), Heuser não tenta cobrir SQL, arquitetura interna de SGBDs ou transações — o livro é deliberadamente estreito e profundo em um único problema: como ir de um conjunto de requisitos de informação até um esquema relacional bem projetado, e como fazer o caminho inverso (engenharia reversa) quando você herda um sistema legado sem documentação.
-
-Um traço particular do livro é a discussão de **engenharia reversa**: a maioria dos livros de banco de dados assume que você está projetando do zero, mas Heuser dedica capítulos inteiros a extrair um modelo conceitual a partir de um esquema relacional existente ou até de descrições de arquivos convencionais (por exemplo, registros COBOL de sistemas legados), usando a normalização como ferramenta de diagnóstico nesse processo inverso. O livro foi concebido para não exigir conhecimento prévio de banco de dados nem de engenharia de software, o que o torna adequado tanto para uma primeira disciplina de graduação quanto para autoestudo por profissionais de TI.
+O livro ensina a sair da descrição de um negócio e chegar às tabelas de um banco de dados, e também a fazer o caminho inverso. Não ensina SQL nem um SGBD específico.
 
 ## Estrutura do livro
 
@@ -86,3 +86,9 @@ Este é um livro fundamentalmente prático: seu valor não está em memorizar de
 - **Antes de iniciar o Bloco 5 (Projeto Lógico):** revise os Blocos 2, 3 e 4 juntos — o mapeamento ER→relacional depende diretamente do modelo ER construído nos blocos anteriores e do vocabulário relacional do Bloco 4.
 - **Antes de iniciar o Bloco 6 (Engenharia Reversa de Arquivos):** revise o Bloco 5 por completo — a normalização deste bloco é apresentada como ferramenta de diagnóstico para o mesmo tipo de problema de mapeamento visto no Bloco 5, só que no sentido inverso.
 - **Ao final do Bloco 6:** separe uma sessão extra (sem ler conteúdo novo) para resolver, de memória e sem consultar o gabarito primeiro, dois ou três exercícios do Capítulo 7 que cubram um cenário completo de ponta a ponta — desde a descrição textual até o esquema relacional final. Isso testa a integração de todos os blocos anteriores, que é o verdadeiro objetivo do livro.
+
+## Tese central (leia só depois de terminar o livro)
+
+O livro cobre duas etapas centrais do projeto de um banco de dados: a **modelagem conceitual**, usando a abordagem entidade-relacionamento (ER) na notação original de Peter Chen, e o **projeto lógico**, que transforma esse modelo conceitual em um modelo relacional implementável em um SGBD. Diferente de livros de fundamentos de banco de dados mais amplos (como Silberschatz ou Elmasri/Navathe), Heuser não tenta cobrir SQL, arquitetura interna de SGBDs ou transações — o livro é deliberadamente estreito e profundo em um único problema: como ir de um conjunto de requisitos de informação até um esquema relacional bem projetado, e como fazer o caminho inverso (engenharia reversa) quando você herda um sistema legado sem documentação.
+
+Um traço particular do livro é a discussão de **engenharia reversa**: a maioria dos livros de banco de dados assume que você está projetando do zero, mas Heuser dedica capítulos inteiros a extrair um modelo conceitual a partir de um esquema relacional existente ou até de descrições de arquivos convencionais (por exemplo, registros COBOL de sistemas legados), usando a normalização como ferramenta de diagnóstico nesse processo inverso. O livro foi concebido para não exigir conhecimento prévio de banco de dados nem de engenharia de software, o que o torna adequado tanto para uma primeira disciplina de graduação quanto para autoestudo por profissionais de TI.

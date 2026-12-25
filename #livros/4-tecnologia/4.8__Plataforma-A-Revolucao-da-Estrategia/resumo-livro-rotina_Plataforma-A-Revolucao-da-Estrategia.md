@@ -2,13 +2,13 @@
 
 ## Sobre o livro
 
-**Autores:** Geoffrey G. Parker, Marshall W. Van Alstyne e Sangeet Paul Choudary.
-**Ano:** edição original em inglês ("Platform Revolution") de 2016; a edição brasileira, publicada pela Alta Books com prefácio de Carlos Piazza, é de 2019.
-**Categoria temática:** estratégia-inovação.
+**Autores:** Geoffrey G. Parker, Marshall W. Van Alstyne e Sangeet Paul Choudary.  
+**Ano de publicação original:** edição original em inglês ("Platform Revolution") de 2016; a edição brasileira, publicada pela Alta Books com prefácio de Carlos Piazza, é de 2019.  
+**Edição usada neste plano:** edição brasileira (Alta Books, 2019).  
+**Categoria temática:** Tecnologia (o livro é de estratégia, mas trata de negócios digitais, por isso fica junto da base tecnológica)  
+**Tipo e dificuldade:** prático, de estratégia; intermediária
 
-O livro tem uma tese central: a economia está passando de um modelo de negócio de "pipeline" (linear — a empresa produz algo e entrega a um cliente) para um modelo de "plataforma" (a empresa constrói uma infraestrutura que conecta produtores e consumidores externos, permitindo que eles criem valor uns para os outros). Os autores — dois pesquisadores do MIT que ajudaram a desenvolver a teoria de mercados de dois lados, e um consultor que aplicou essa teoria na prática — argumentam que esse deslocamento não é uma moda passageira de startups de tecnologia, mas uma mudança estrutural na forma como valor é criado e capturado, impulsionada pela queda no custo de conectar pessoas e organizações via tecnologia digital.
-
-O argumento se desenvolve em uma progressão prática: primeiro estabelece por que as plataformas vencem (efeitos de rede — o valor de um produto aumenta com o número de usuários, algo estruturalmente diferente das economias de escala tradicionais), depois cobre como projetar, lançar, monetizar, abrir e governar uma plataforma, e fecha discutindo como medir seu sucesso, como competir estrategicamente nesse ambiente e quais são as implicações mais amplas (regulatórias, sociais, de emprego) desse modelo de negócio. É um livro de negócios voltado à aplicação prática, com estudos de caso de empresas como Google, Amazon, Uber e Airbnb, e recomenda o uso de ferramentas complementares como o Business Model Canvas para estruturar a aplicação dos conceitos a um negócio real.
+O livro examina negócios que conectam grupos de usuários em vez de só vender um produto, e o que muda no projeto, no lançamento, na cobrança e nas regras desse tipo de empresa.
 
 ## Estrutura do livro
 
@@ -107,6 +107,12 @@ Este é um livro de estratégia de negócios organizado como um guia de aplicaç
 
 - **Antes de iniciar o Bloco 3 (Arquitetura):** revise o Bloco 2 (Efeitos de Rede) — decisões de arquitetura são feitas justamente para maximizar efeitos de rede positivos e minimizar os negativos.
 - **Antes de iniciar o Bloco 5 (Lançamento):** revise os Blocos 2 e 3 juntos — as estratégias de lançamento só fazem sentido à luz do problema do ovo e da galinha, que decorre diretamente dos efeitos de rede e das escolhas de arquitetura.
-- **Antes de iniciar o Bloco 8 (Governança):** revise o Bloco 7 (Abertura) — governança e abertura são decisões interligadas: quanto mais aberta a plataforma, mais峰 a governança precisa fazer para manter a qualidade.
+- **Antes de iniciar o Bloco 8 (Governança):** revise o Bloco 7 (Abertura) — governança e abertura são decisões interligadas: quanto mais aberta a plataforma, mais a governança precisa fazer para manter a qualidade.
 - **Antes de iniciar o Bloco 10 (Estratégia):** revise os Blocos 2, 6 e 9 (Efeitos de Rede, Monetização e Métricas) — a estratégia competitiva de uma plataforma se apoia diretamente nesses três pilares.
 - **Antes de iniciar o Bloco 12 (Amanhã):** revise todos os blocos anteriores em uma sessão de síntese — o capítulo final pede que você projete os princípios do livro inteiro sobre tendências futuras, então vale a pena ter o conjunto completo fresco na memória.
+
+## Tese central (leia só depois de terminar o livro)
+
+O livro tem uma tese central: a economia está passando de um modelo de negócio de "pipeline" (linear — a empresa produz algo e entrega a um cliente) para um modelo de "plataforma" (a empresa constrói uma infraestrutura que conecta produtores e consumidores externos, permitindo que eles criem valor uns para os outros). Os autores — dois pesquisadores do MIT que ajudaram a desenvolver a teoria de mercados de dois lados, e um consultor que aplicou essa teoria na prática — argumentam que esse deslocamento não é uma moda passageira de startups de tecnologia, mas uma mudança estrutural na forma como valor é criado e capturado, impulsionada pela queda no custo de conectar pessoas e organizações via tecnologia digital.
+
+O argumento se desenvolve em uma progressão prática: primeiro estabelece por que as plataformas vencem (efeitos de rede — o valor de um produto aumenta com o número de usuários, algo estruturalmente diferente das economias de escala tradicionais), depois cobre como projetar, lançar, monetizar, abrir e governar uma plataforma, e fecha discutindo como medir seu sucesso, como competir estrategicamente nesse ambiente e quais são as implicações mais amplas (regulatórias, sociais, de emprego) desse modelo de negócio. É um livro de negócios voltado à aplicação prática, com estudos de caso de empresas como Google, Amazon, Uber e Airbnb, e recomenda o uso de ferramentas complementares como o Business Model Canvas para estruturar a aplicação dos conceitos a um negócio real.

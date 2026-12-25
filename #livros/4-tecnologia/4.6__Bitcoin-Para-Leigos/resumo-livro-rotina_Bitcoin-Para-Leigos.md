@@ -2,13 +2,13 @@
 
 ## Sobre o livro
 
-**Autores:** Peter Kent e Tyler Bain
-**Ano de publicação original:** título original *Bitcoin For Dummies*, 2ª edição (Wiley, 2023); edição brasileira *Bitcoin Para Leigos* publicada pela Alta Books em 2023, na coleção "Para Leigos".
-**Categoria temática:** Tecnologia. O livro não constrói um argumento econômico (como faz *O Padrão Bitcoin*) — é um guia operacional: explica como o bitcoin funciona tecnicamente e como usá-lo na prática (carteiras, compra, segurança, mineração). Por isso se encaixa melhor em tecnologia do que em finanças, mesmo tendo um capítulo sobre investimento.
+**Autores:** Peter Kent e Tyler Bain  
+**Ano de publicação original:** título original *Bitcoin For Dummies*, 2ª edição (Wiley, 2023); edição brasileira *Bitcoin Para Leigos* publicada pela Alta Books em 2023, na coleção "Para Leigos".  
+**Edição usada neste plano:** edição brasileira (Alta Books, 2023).  
+**Categoria temática:** Tecnologia. O livro não constrói um argumento econômico (como faz *O Padrão Bitcoin*) — é um guia operacional: explica como o bitcoin funciona tecnicamente e como usá-lo na prática (carteiras, compra, segurança, mineração). Por isso se encaixa melhor em tecnologia do que em finanças, mesmo tendo um capítulo sobre investimento.  
+**Tipo e dificuldade:** prático; introdutória
 
-O livro é um guia introdutório, no formato característico da coleção "Para Leigos": linguagem acessível, sem pressupor conhecimento prévio, organizado para ser consultado tanto sequencialmente quanto por partes isoladas conforme a dúvida do leitor. Ele parte do zero — o que é dinheiro digital, quem é (ou seria) Satoshi Nakamoto, e por que o bitcoin tem valor sem ser lastreado por nada tangível — e avança progressivamente para o funcionamento técnico (razão distribuída, rede peer-to-peer, blocos e blockchain), depois para o uso prático (comprar, guardar, proteger e investir em bitcoin) e, por fim, para tópicos de quem já não é mais iniciante (mineração, adoção institucional e por países, e as críticas mais comuns feitas ao bitcoin).
-
-Diferente de um livro de tese única, este é estruturado como manual de referência prático: cada capítulo é relativamente autocontido e a ambição não é convencer o leitor de uma posição econômica, mas equipá-lo para operar com segurança no ecossistema do bitcoin — da primeira compra à proteção contra os erros mais comuns que levam pessoas a perder acesso às próprias moedas. Os capítulos finais, no formato "A Parte dos Dez" (marca registrada da coleção), condensam listas práticas de dicas e recursos, funcionando mais como checklist de consulta do que como leitura corrida.
+O livro apresenta o bitcoin a quem está começando: o que é, como comprar, guardar e proteger, e quais críticas recebe.
 
 ## Estrutura do livro
 
@@ -98,6 +98,12 @@ Sugestão: 10 sessões, uma por capítulo nas Partes 1 a 3, e uma sessão final 
 - **Antes da Sessão 7:** revisar os capítulos 3, 4 e 5 juntos, listando de memória o fluxo completo — comprar, guardar e proteger — como se fosse explicar o processo a alguém que nunca teve bitcoin.
 - **Antes da Sessão 9:** revisar o capítulo 6 (Investindo) antes de entrar nas objeções do capítulo 9, já que várias críticas (volatilidade, bolha) dialogam diretamente com o que foi discutido sobre investimento.
 - **Uma semana após terminar o livro:** revisão final focada nos capítulos 4, 5 e 9 — são os capítulos mais aplicáveis no dia a dia (custódia, segurança e resposta a objeções de terceiros) e os que mais valem a pena fixar com precisão de procedimento, não apenas de conceito.
+
+## Tese central (leia só depois de terminar o livro)
+
+O livro é um guia introdutório, no formato característico da coleção "Para Leigos": linguagem acessível, sem pressupor conhecimento prévio, organizado para ser consultado tanto sequencialmente quanto por partes isoladas conforme a dúvida do leitor. Ele parte do zero — o que é dinheiro digital, quem é (ou seria) Satoshi Nakamoto, e por que o bitcoin tem valor sem ser lastreado por nada tangível — e avança progressivamente para o funcionamento técnico (razão distribuída, rede peer-to-peer, blocos e blockchain), depois para o uso prático (comprar, guardar, proteger e investir em bitcoin) e, por fim, para tópicos de quem já não é mais iniciante (mineração, adoção institucional e por países, e as críticas mais comuns feitas ao bitcoin).
+
+Diferente de um livro de tese única, este é estruturado como manual de referência prático: cada capítulo é relativamente autocontido e a ambição não é convencer o leitor de uma posição econômica, mas equipá-lo para operar com segurança no ecossistema do bitcoin — da primeira compra à proteção contra os erros mais comuns que levam pessoas a perder acesso às próprias moedas. Os capítulos finais, no formato "A Parte dos Dez" (marca registrada da coleção), condensam listas práticas de dicas e recursos, funcionando mais como checklist de consulta do que como leitura corrida.
 
 ## Notas de pesquisa
 

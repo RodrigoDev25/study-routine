@@ -2,13 +2,13 @@
 
 ## Sobre o livro
 
-**Autor:** Andrew S. Tanenbaum (a partir da 4ª edição, em coautoria com Herbert Bos).
-**Ano:** primeira edição original em 1992 ("Modern Operating Systems"); a tradução mais difundida no Brasil é a 4ª edição (Pearson, 2016), que atualizou o conteúdo para incluir virtualização, computação em nuvem, multinúcleo, Windows 8 e Android. Há também edições anteriores (2ª e 3ª, sem Bos como coautor) e uma 5ª edição mais recente em inglês — se você está com uma dessas, os números de capítulo abaixo podem deslocar em uma ou duas posições, mas a estrutura temática se mantém.
-**Categoria temática:** tecnologia.
+**Autor:** Andrew S. Tanenbaum (a partir da 4ª edição, em coautoria com Herbert Bos).  
+**Ano de publicação original:** primeira edição original em 1992 ("Modern Operating Systems"); a tradução mais difundida no Brasil é a 4ª edição (Pearson, 2016), que atualizou o conteúdo para incluir virtualização, computação em nuvem, multinúcleo, Windows 8 e Android. Há também edições anteriores (2ª e 3ª, sem Bos como coautor) e uma 5ª edição mais recente em inglês — se você está com uma dessas, os números de capítulo abaixo podem deslocar em uma ou duas posições, mas a estrutura temática se mantém.  
+**Edição usada neste plano:** 4ª edição em português (Pearson, 2016).  
+**Categoria temática:** Tecnologia.  
+**Tipo e dificuldade:** técnico; avançada
 
-O livro é o principal texto de referência em cursos de graduação em Ciência da Computação e Engenharia de Computação para a disciplina de Sistemas Operacionais. Sua tese central é que um sistema operacional resolve dois problemas complementares: oferecer aos programas e usuários uma **máquina estendida** (abstrações limpas — processos, arquivos, memória virtual — que escondem a complexidade e a heterogeneidade do hardware) e atuar como **gerenciador de recursos** (CPU, memória, disco, dispositivos de E/S), arbitrando o acesso concorrente de múltiplos processos e usuários de forma eficiente e segura.
-
-O argumento se desenvolve por camadas de abstração crescente: começa pelos conceitos fundamentais (processos, threads, memória, arquivos, E/S), passa pelos problemas clássicos de concorrência (deadlocks), avança para tópicos que ganharam relevância nas últimas duas décadas (virtualização, nuvem, sistemas multiprocessados, segurança) e fecha com estudos de caso de sistemas reais (UNIX/Linux/Android e Windows), nos quais os conceitos teóricos são confrontados com implementações concretas. Tanenbaum é conhecido por um estilo que combina rigor técnico com opinião — ele não esconde preferências de design (por exemplo, por microkernels e por simplicidade sobre "featurism"), o que torna a leitura mais argumentativa do que a de um manual neutro.
+O livro explica o que um sistema operacional faz e como faz: processos, memória, arquivos, entrada e saída e segurança. Compara os conceitos com sistemas reais.
 
 ## Estrutura do livro
 
@@ -130,6 +130,12 @@ Este é um livro técnico e cumulativo: cada capítulo pressupõe vocabulário e
 - **Antes de iniciar o Bloco 10 (UNIX/Linux):** revise Blocos 1 a 6 por completo — este é o primeiro grande ponto de integração do livro; separe uma sessão extra só para reler suas anotações-síntese desses seis blocos, sem ler texto novo.
 - **Antes de iniciar o Bloco 11 (Windows):** revise Bloco 10 — a comparação entre os dois sistemas é o objetivo didático do par de capítulos.
 - **Antes de iniciar o Bloco 12 (Projeto):** revise as anotações de todos os blocos anteriores — este capítulo é uma síntese avaliativa, não conteúdo novo.
+
+## Tese central (leia só depois de terminar o livro)
+
+O livro é o principal texto de referência em cursos de graduação em Ciência da Computação e Engenharia de Computação para a disciplina de Sistemas Operacionais. Sua tese central é que um sistema operacional resolve dois problemas complementares: oferecer aos programas e usuários uma **máquina estendida** (abstrações limpas — processos, arquivos, memória virtual — que escondem a complexidade e a heterogeneidade do hardware) e atuar como **gerenciador de recursos** (CPU, memória, disco, dispositivos de E/S), arbitrando o acesso concorrente de múltiplos processos e usuários de forma eficiente e segura.
+
+O argumento se desenvolve por camadas de abstração crescente: começa pelos conceitos fundamentais (processos, threads, memória, arquivos, E/S), passa pelos problemas clássicos de concorrência (deadlocks), avança para tópicos que ganharam relevância nas últimas duas décadas (virtualização, nuvem, sistemas multiprocessados, segurança) e fecha com estudos de caso de sistemas reais (UNIX/Linux/Android e Windows), nos quais os conceitos teóricos são confrontados com implementações concretas. Tanenbaum é conhecido por um estilo que combina rigor técnico com opinião — ele não esconde preferências de design (por exemplo, por microkernels e por simplicidade sobre "featurism"), o que torna a leitura mais argumentativa do que a de um manual neutro.
 
 ## Notas de pesquisa
 

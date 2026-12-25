@@ -1,16 +1,14 @@
-# Mindset: The New Psychology of Success — Resumo e Rotina de Estudo
+# Mindset — Resumo e Rotina de Estudo
 
 ## Sobre o livro
 
-**Autor:** Carol S. Dweck, Ph.D. (psicóloga, professora em Stanford)
-**Ano de publicação original:** 2006 (edição atualizada em 2016, com material adicional sobre o "falso mindset de crescimento")
-**Categoria temática:** liderança-relações (com forte componente de psicologia aplicada; o livro atravessa também educação, esportes e negócios, mas seu núcleo é sobre como crenças pessoais moldam comportamento e relações)
+**Autor:** Carol S. Dweck, Ph.D. (psicóloga, professora em Stanford)  
+**Ano de publicação original:** 2006 (edição atualizada em 2016, com material adicional sobre o "falso mindset de crescimento")  
+**Edição usada neste plano:** não informada. Confira o sumário do seu exemplar antes da primeira sessão.  
+**Categoria temática:** Liderança e Relações (com forte componente de psicologia aplicada; o livro atravessa também educação, esportes e negócios, mas seu núcleo é sobre como crenças pessoais moldam comportamento e relações)  
+**Tipo e dificuldade:** conceitual, baseado em pesquisa; introdutória
 
-Dweck constrói sua tese central a partir de décadas de pesquisa em motivação e desenvolvimento: as pessoas operam, de forma relativamente estável, sob um de dois "mindsets" — o **mindset fixo**, que trata inteligência, talento e caráter como traços dados e imutáveis, e o **mindset de crescimento**, que os trata como qualidades cultiváveis através de esforço, estratégia e input dos outros. Essa crença não é um detalhe cognitivo periférico: ela determina como a pessoa interpreta desafio, esforço, crítica e o sucesso alheio, e por consequência molda trajetórias inteiras em escola, esporte, trabalho e relacionamentos.
-
-A autora argumenta que o mindset fixo gera uma necessidade constante de provar-se (cada tarefa vira um teste de valor pessoal), o que leva a evitar desafios, desistir diante de obstáculos, ver esforço como sinal de fraqueza e sentir-se ameaçado pelo sucesso dos outros. O mindset de crescimento, ao contrário, permite abraçar desafios, persistir diante de contratempos, ver esforço como caminho para maestria, aprender com críticas e inspirar-se no sucesso alheio. Dweck sustenta essa tese com estudos de caso em esportes (Michael Jordan vs. atletas que estagnaram), negócios (Enron e a cultura do "gênio" vs. empresas que cultivaram aprendizado contínuo), educação e criação de filhos — sempre voltando ao ponto de que o mindset não é fixo em si mesmo: pode ser identificado, questionado e mudado.
-
-Na edição atualizada, Dweck adiciona uma camada crítica importante: alerta contra o "falso mindset de crescimento" — a apropriação superficial do conceito (elogiar o esforço de qualquer jeito, ignorar resultado) sem a mudança real de crença e prática que o conceito exige.
+O livro investiga como as crenças de uma pessoa sobre a própria capacidade influenciam o que ela faz diante de esforço, erro e crítica. Os exemplos vêm de esporte, negócios, relações e educação.
 
 ## Estrutura do livro
 
@@ -70,3 +68,11 @@ O livro tem uma estrutura progressiva e cumulativa: o Capítulo 1 e 2 estabelece
 - **Antes do Bloco 5:** revisar as anotações do Bloco 3 (talento e realização) e do Bloco 4 (esporte) juntas, buscando o padrão comum entre os dois domínios antes de entrar em negócios.
 - **Antes do Bloco 7:** revisar as anotações dos Blocos 4, 5 e 6 (esporte, negócios, relações) e escrever uma frase de síntese para cada domínio, respondendo "qual é o mecanismo do mindset fixo aqui, especificamente?" — isso prepara o terreno para o capítulo final sobre mudança.
 - **Depois de terminar o livro:** revisão final integrando todos os blocos — escrever, de memória, um mapa de uma página conectando os 8 capítulos, sem reabrir o livro, e só depois conferir contra as anotações originais.
+
+## Tese central (leia só depois de terminar o livro)
+
+Dweck constrói sua tese central a partir de décadas de pesquisa em motivação e desenvolvimento: as pessoas operam, de forma relativamente estável, sob um de dois "mindsets" — o **mindset fixo**, que trata inteligência, talento e caráter como traços dados e imutáveis, e o **mindset de crescimento**, que os trata como qualidades cultiváveis através de esforço, estratégia e input dos outros. Essa crença não é um detalhe cognitivo periférico: ela determina como a pessoa interpreta desafio, esforço, crítica e o sucesso alheio, e por consequência molda trajetórias inteiras em escola, esporte, trabalho e relacionamentos.
+
+A autora argumenta que o mindset fixo gera uma necessidade constante de provar-se (cada tarefa vira um teste de valor pessoal), o que leva a evitar desafios, desistir diante de obstáculos, ver esforço como sinal de fraqueza e sentir-se ameaçado pelo sucesso dos outros. O mindset de crescimento, ao contrário, permite abraçar desafios, persistir diante de contratempos, ver esforço como caminho para maestria, aprender com críticas e inspirar-se no sucesso alheio. Dweck sustenta essa tese com estudos de caso em esportes (Michael Jordan vs. atletas que estagnaram), negócios (Enron e a cultura do "gênio" vs. empresas que cultivaram aprendizado contínuo), educação e criação de filhos — sempre voltando ao ponto de que o mindset não é fixo em si mesmo: pode ser identificado, questionado e mudado.
+
+Na edição atualizada, Dweck adiciona uma camada crítica importante: alerta contra o "falso mindset de crescimento" — a apropriação superficial do conceito (elogiar o esforço de qualquer jeito, ignorar resultado) sem a mudança real de crença e prática que o conceito exige.

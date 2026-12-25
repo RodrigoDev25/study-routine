@@ -1,16 +1,14 @@
-# Lógica de Programação: A Construção de Algoritmos e Estruturas de Dados — Resumo e Rotina de Estudo
+# Lógica de Programação — Resumo e Rotina de Estudo
 
 ## Sobre o livro
 
-**Autores:** André Luiz Villar Forbellone e Henri Frederico Eberspächer (Eberspächer com doutorado em Computação pela Université Montpellier II, França)
-**Ano de publicação original:** 2003 (1ª edição; 3ª edição em 2005, 4ª edição em 2022, esta última com introdução ao Python)
-**Categoria temática:** tecnologia (livro didático introdutório de lógica de programação e construção de algoritmos, base para qualquer linguagem de programação)
+**Autores:** André Luiz Villar Forbellone e Henri Frederico Eberspächer (Eberspächer com doutorado em Computação pela Université Montpellier II, França)  
+**Ano de publicação original:** 2003 (1ª edição; 3ª edição em 2005, 4ª edição em 2022, esta última com introdução ao Python)  
+**Edição usada neste plano:** não informada. Confira o sumário do seu exemplar antes da primeira sessão.  
+**Categoria temática:** Tecnologia (livro didático introdutório de lógica de programação e construção de algoritmos, base para qualquer linguagem de programação)  
+**Tipo e dificuldade:** técnico, com exercícios; introdutória
 
-O livro parte de uma premissa pedagógica deliberada: ensinar lógica de programação de forma independente de qualquer linguagem específica, para que o estudante desenvolva primeiro a capacidade de pensar algoritmicamente — decompor um problema em passos precisos e sequenciais — antes de se preocupar com a sintaxe de C, Python, Java ou qualquer outra linguagem. Os autores argumentam que essa separação é o que permite ao leitor, depois de dominar o livro, assimilar com facilidade praticamente qualquer linguagem de programação existente ou futura, porque a lógica subjacente (sequência, decisão, repetição, estruturas de dados) é a mesma em todas elas.
-
-O livro constrói esse raciocínio de forma incremental: começa definindo o que é um algoritmo e como representá-lo (pseudocódigo, fluxograma), passa por conceitos fundamentais como tipos de dados, variáveis, constantes e expressões, avança para as estruturas de controle que permitem tomar decisões (condicionais) e repetir ações (laços), e então introduz estruturas de dados — primeiro simples (vetores, matrizes), depois a modularização do código em sub-rotinas, e por fim estruturas de dados avançadas (como listas encadeadas, pilhas, filas) e manipulação de arquivos.
-
-Cada capítulo é construído com exemplos e analogias do cotidiano, exercícios de fixação (que consolidam cada subtópico) e exercícios propostos ao final (que cobrem o capítulo inteiro) — um formato que já embute parte da metodologia de recuperação ativa que esta rotina reforça. Os próprios autores notam que os capítulos finais (estruturas de dados avançadas, módulos, arquivos) têm razoável independência entre si e podem ser estudados na ordem de interesse do leitor, embora os quatro primeiros capítulos formem uma base sequencial obrigatória.
+O livro ensina a transformar um problema em uma sequência de passos que um computador possa executar, antes de se preocupar com uma linguagem específica.
 
 ## Estrutura do livro
 
@@ -69,3 +67,11 @@ Os próprios autores indicam a arquitetura do livro: os quatro primeiros capítu
 - **Antes do Bloco 4:** revisar o Bloco 3 (estruturas de controle) refazendo o rastreamento manual de um dos algoritmos escritos naquele bloco — vetores e matrizes do Bloco 4 são quase sempre percorridos usando laços de repetição, então essa habilidade precisa estar consolidada.
 - **Antes do Bloco 6:** revisar os Blocos 4 e 5 (estruturas de dados simples e módulos) em conjunto — as estruturas de dados avançadas do Bloco 6 frequentemente são implementadas como conjuntos de módulos que operam sobre uma estrutura de dados subjacente.
 - **Depois de terminar o livro:** revisão final integrando os 7 blocos — escolha um problema simples do zero (por exemplo, gerenciar uma lista de tarefas) e escreva à mão, sem consultar o livro, um algoritmo completo que use pelo menos uma estrutura de controle, uma estrutura de dados, um módulo e uma operação de arquivo; só depois confira contra as anotações originais de cada bloco.
+
+## Tese central (leia só depois de terminar o livro)
+
+O livro parte de uma premissa pedagógica deliberada: ensinar lógica de programação de forma independente de qualquer linguagem específica, para que o estudante desenvolva primeiro a capacidade de pensar algoritmicamente — decompor um problema em passos precisos e sequenciais — antes de se preocupar com a sintaxe de C, Python, Java ou qualquer outra linguagem. Os autores argumentam que essa separação é o que permite ao leitor, depois de dominar o livro, assimilar com facilidade praticamente qualquer linguagem de programação existente ou futura, porque a lógica subjacente (sequência, decisão, repetição, estruturas de dados) é a mesma em todas elas.
+
+O livro constrói esse raciocínio de forma incremental: começa definindo o que é um algoritmo e como representá-lo (pseudocódigo, fluxograma), passa por conceitos fundamentais como tipos de dados, variáveis, constantes e expressões, avança para as estruturas de controle que permitem tomar decisões (condicionais) e repetir ações (laços), e então introduz estruturas de dados — primeiro simples (vetores, matrizes), depois a modularização do código em sub-rotinas, e por fim estruturas de dados avançadas (como listas encadeadas, pilhas, filas) e manipulação de arquivos.
+
+Cada capítulo é construído com exemplos e analogias do cotidiano, exercícios de fixação (que consolidam cada subtópico) e exercícios propostos ao final (que cobrem o capítulo inteiro) — um formato que já embute parte da metodologia de recuperação ativa que esta rotina reforça. Os próprios autores notam que os capítulos finais (estruturas de dados avançadas, módulos, arquivos) têm razoável independência entre si e podem ser estudados na ordem de interesse do leitor, embora os quatro primeiros capítulos formem uma base sequencial obrigatória.

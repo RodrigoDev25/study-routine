@@ -1,5 +1,5 @@
 # Feedbacks
 
-Este diretório reúne os feedbacks gerados pela IA a cada sessão de estudo — um arquivo por dia, por livro.
+Avaliações geradas pela IA, um arquivo por dia de estudo.
 
-Padrão de nome dos arquivos e organização: ver `AAAA-MM-DD_livro.md`.
+Nome dos arquivos: `AAAA-MM-DD_Nao-Me-Faca-Pensar.md`.
