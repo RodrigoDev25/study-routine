@@ -41,11 +41,11 @@ study-routine/
 │   ├── 3-financas/
 │   ├── 4-tecnologia/
 │   └── 5-biografia-outros/
-├── padroes_nomeclatura_arquivos/
+├── padroes_nomenclatura_arquivos/
 │   ├── #padronizacao-feedbacks.md
 │   └── #padronizacao-scans.md
 ├── prompts/
-│   ├── agente-feedback_prompt-claude.md
+│   ├── agente-feedback.md
 │   └── agente-gerador-livreto.md
 ├── Lista-de-Livros.pdf
 └── README.md
@@ -58,12 +58,12 @@ Cada livro segue sempre o mesmo padrão interno, independentemente da categoria:
 ```
 1-estrategia-inovacao/
 ├── livreto_1-estrategia-inovacao.pdf
-└── 1.1__Titulo-Do-Livro/
-    ├── resumo-livro-rotina_Titulo-Do-Livro.md
-    ├── scans_Titulo-Do-Livro/
-    │   └── AAAA-MM-DD_Titulo-Do-Livro.pdf
-    └── feedbacks_Titulo-Do-Livro/
-        └── AAAA-MM-DD_Titulo-Do-Livro.md
+└── 1.1__Titulo-do-Livro/
+    ├── resumo-livro-rotina_Titulo-do-Livro.md
+    ├── scans_Titulo-do-Livro/
+    │   └── AAAA-MM-DD_Titulo-do-Livro.pdf
+    └── feedbacks_Titulo-do-Livro/
+        └── AAAA-MM-DD_Titulo-do-Livro.md
 ```
 
 | Item | Conteúdo |
@@ -73,20 +73,27 @@ Cada livro segue sempre o mesmo padrão interno, independentemente da categoria:
 | `scans_*/` | Páginas escritas à mão, escaneadas, uma por sessão (ou por parte, quando necessário). |
 | `feedbacks_*/` | Avaliações geradas pela IA a partir do conteúdo escrito, um arquivo por dia de estudo. |
 
+### Sessões e blocos
+
+- **Sessão:** uma sentada de estudo. Tem foco, pergunta-guia e ponto de atenção.
+- **Bloco:** um trecho do livro que pode levar mais de uma sessão. Quando é dividido, as sessões recebem o número do bloco (2.1, 2.2).
+
+Cada plano começa sem revelar a conclusão do autor. A seção "Tese central" fica no fim, para ler só depois de terminar o livro e comparar com as anotações.
+
 ## Padronização de nomes
 
-Para manter o histórico ordenável cronologicamente e legível sem a necessidade de abrir cada arquivo, escaneamentos e feedbacks seguem convenções fixas de nomenclatura, documentadas em [`padroes_nomeclatura_arquivos/`](./padroes_nomeclatura_arquivos):
+Para manter o histórico ordenável cronologicamente e legível sem a necessidade de abrir cada arquivo, escaneamentos e feedbacks seguem convenções fixas de nomenclatura, documentadas em [`padroes_nomenclatura_arquivos/`](./padroes_nomenclatura_arquivos):
 
 | Tipo | Padrão | Exemplo |
 |---|---|---|
-| Escaneamento | `AAAA-MM-DD_Titulo-Do-Livro.ext` | `2026-08-17_Titulo-Do-Livro.pdf` |
-| Feedback | `AAAA-MM-DD_Titulo-Do-Livro.md` | `2026-08-17_Titulo-Do-Livro.md` |
+| Escaneamento | `AAAA-MM-DD_Titulo-do-Livro.ext` | `2026-08-17_Titulo-do-Livro.pdf` |
+| Feedback | `AAAA-MM-DD_Titulo-do-Livro.md` | `2026-08-17_Titulo-do-Livro.md` |
 
 Regras completas:
-- [`#padronizacao-scans.md`](./padroes_nomeclatura_arquivos/%23padronizacao-scans.md)
-- [`#padronizacao-feedbacks.md`](./padroes_nomeclatura_arquivos/%23padronizacao-feedbacks.md)
+- [`#padronizacao-scans.md`](./padroes_nomenclatura_arquivos/%23padronizacao-scans.md)
+- [`#padronizacao-feedbacks.md`](./padroes_nomenclatura_arquivos/%23padronizacao-feedbacks.md)
 
-Regra central em ambos os casos: data no formato ISO primeiro, um arquivo de feedback por dia por livro (mesmo com múltiplas sessões), e título do livro em Title Case, sem acentos, com hífen entre as palavras.
+Regra central em ambos os casos: data no formato ISO primeiro, um arquivo de feedback por dia por livro (mesmo com múltiplas sessões), e título do livro com iniciais maiúsculas, menos em artigos e preposições no meio do título, sem acentos e com hífen entre as palavras (ex.: `As-Leis-da-Natureza-Humana`). Pastas e arquivos de um livro usam sempre o mesmo título.
 
 ## Prompts
 
@@ -95,7 +102,7 @@ O diretório [`prompts/`](./prompts) reúne os prompts usados para padronizar a 
 | Prompt | Quando usar | O que enviar | O que gera |
 |---|---|---|---|
 | [`agente-gerador-livreto.md`](./prompts/agente-gerador-livreto.md) | Antes de começar um livro ou uma área | Nome do livro e edição, ou a pasta da área | Plano de estudo (`.md`) de cada livro que ainda não tem e livreto em PDF |
-| [`agente-feedback_prompt-claude.md`](./prompts/agente-feedback_prompt-claude.md) | Ao final de cada sessão | Página escaneada e plano do livro | Feedback (`.md`) para o repositório e uma carta curta para o caderno |
+| [`agente-feedback.md`](./prompts/agente-feedback.md) | Ao final de cada sessão | Página escaneada e plano do livro | Feedback (`.md`) para o repositório e uma carta curta para o caderno |
 
 Os dois precisam de uma IA com pesquisa na web. O gerador de livreto também precisa de execução de código para criar o PDF.
 
@@ -105,6 +112,6 @@ Os dois precisam de uma IA com pesquisa na web. O gerador de livreto também pre
 - Um arquivo de feedback por dia, por livro, independentemente de quantas sessões ocorrerem.
 - Nomenclatura cronológica em tudo o que é escaneado ou gerado, para que o histórico se organize por conta própria.
 
-## Lista de Livros Concluidos
+## Lista de Livros Concluídos
 
--
+Nenhum até o momento. A lista completa de leitura está em [`Lista-de-Livros.pdf`](./Lista-de-Livros.pdf).
